@@ -2,17 +2,16 @@ defmodule PhoenixKitStaff.CoreSlotsConformanceTest do
   use ExUnit.Case, async: true
 
   @moduledoc """
-  The pages are built on core components, and two of the slots they fill were
-  added to core after the 2.42.1 release. Against a core that lacks one, the
-  slot is a compile warning and then a render crash (`ArgumentError: lists in
+  The pages are built on core components, and the two slots they fill are
+  carried by every core the `>= 3.5.0` pin in `mix.exs` admits. A resolved
+  `:phoenix_kit` that lacks one means a stale lockfile or an old
+  `PHOENIX_KIT_PATH` checkout, not a pin problem. Without the slot it is a
+  compile warning and then a render crash (`ArgumentError: lists in
   Phoenix.HTML ... got invalid entry: %{__slot__: ...}`) on every page that
   fills it, which reads as dozens of unrelated LiveView failures.
 
-  This names the cause instead. When it fails, the resolved `:phoenix_kit` is
-  older than the release that carries the slot: raise the floor of the
-  `:phoenix_kit` pin in `mix.exs` (keeping the compound form that
-  `core_pin_conformance_test.exs` enforces) once that core release is
-  published, or run against a checkout with `PHOENIX_KIT_PATH=../phoenix_kit`.
+  This names the cause instead. When it fails, re-resolve the deps
+  (`mix deps.get`) or point `PHOENIX_KIT_PATH` at a current checkout.
   """
 
   alias PhoenixKitWeb.Components.Core.{FormSection, TableDefault}
