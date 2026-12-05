@@ -27,7 +27,7 @@ A [PhoenixKit](https://github.com/BeamLabEU/phoenix_kit) plugin that adds **depa
 Add to your parent PhoenixKit app's `mix.exs`:
 
 ```elixir
-{:phoenix_kit_staff, "~> 0.11"}
+{:phoenix_kit_staff, "~> 0.12"}
 # or, from a local checkout:
 {:phoenix_kit_staff, path: "../phoenix_kit_staff"}
 ```
