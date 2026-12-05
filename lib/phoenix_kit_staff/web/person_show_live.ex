@@ -6,8 +6,9 @@ defmodule PhoenixKitStaff.Web.PersonShowLive do
 
   # Comments is a hard dep (the Comments tab embeds CommentsComponent). This
   # attaches a :handle_info lifecycle hook that forwards the composer's
-  # {:leaf_changed, …} message into CommentsComponent.forward_leaf_event/2
-  # (halts only :leaf_changed) — without it "Post comment" silently no-ops.
+  # {:leaf_changed, …} message (and, from comments 0.7, the `@`/`#` typeahead's
+  # {:leaf_suggest, …}) into CommentsComponent.forward_leaf_event/2, halting
+  # only those — without it "Post comment" silently no-ops.
   use PhoenixKitComments.Embed
 
   require Logger

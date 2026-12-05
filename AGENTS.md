@@ -133,7 +133,7 @@ Repo-local aliases:
 
 ### Comments tab
 
-- `PersonShowLive` does `use PhoenixKitComments.Embed`, which installs the hook forwarding the composer's `{:leaf_changed, …}` into `CommentsComponent.forward_leaf_event/2`; `{:comments_updated, _}` has an explicit no-op `handle_info/2`.
+- `PersonShowLive` does `use PhoenixKitComments.Embed`, which installs the hook forwarding the composer's `{:leaf_changed, …}` (and, from comments 0.7, `{:leaf_suggest, …}`) into `CommentsComponent.forward_leaf_event/2`; `{:comments_updated, _}` has an explicit no-op `handle_info/2`.
 - Thread bound by `resource_type = "staff_person"` + `resource_uuid = person.uuid`.
 - Gated at runtime on `PhoenixKitComments.enabled?()` (rescued); `valid_tabs/2` drops the tab when disabled and deep links fall back to Overview.
 
