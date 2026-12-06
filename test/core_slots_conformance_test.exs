@@ -3,7 +3,7 @@ defmodule PhoenixKitStaff.CoreSlotsConformanceTest do
 
   @moduledoc """
   The pages are built on core components, and the two slots they fill are
-  carried by every core the `>= 3.5.0` pin in `mix.exs` admits. A resolved
+  carried by every core the `>= 3.11.0` pin in `mix.exs` admits. A resolved
   `:phoenix_kit` that lacks one means a stale lockfile or an old
   `PHOENIX_KIT_PATH` checkout, not a pin problem. Without the slot it is a
   compile warning and then a render crash (`ArgumentError: lists in

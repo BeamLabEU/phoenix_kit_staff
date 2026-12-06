@@ -84,10 +84,10 @@ defmodule PhoenixKitStaff.MixProject do
 
   defp deps do
     [
-      # Floor 3.5.0, ceiling open through every core 3.x. Compound form, never
+      # Floor 3.11.0, ceiling open through every core 3.x. Compound form, never
       # a three-segment `~>`, which would pin a single core minor (see
       # test/core_pin_conformance_test.exs).
-      pk_dep(:phoenix_kit, ">= 3.5.0 and < 4.0.0"),
+      pk_dep(:phoenix_kit, ">= 3.11.0 and < 4.0.0"),
       # Hard dep: PersonShowLive embeds the comment thread (Comments tab) and
       # `use PhoenixKitComments.Embed` for the composer's Leaf-event forwarding,
       # both compile-time. `Embed` arrived *mid*-0.2.x — in 0.2.6 — so `~> 0.2`

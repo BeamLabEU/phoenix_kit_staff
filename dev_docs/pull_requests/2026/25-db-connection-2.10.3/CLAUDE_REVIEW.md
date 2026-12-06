@@ -30,8 +30,14 @@ dependencies it now resolves.
 ## Release prep
 
 - `@version` 0.12.0 (a minor bump: the raised core floor makes hosts on core
-  older than 3.5.0 unable to resolve this release); CHANGELOG entry; README
+  older than the floor unable to resolve this release); CHANGELOG entry; README
   install snippet `~> 0.12`.
+- Core floor then raised to `>= 3.11.0 and < 4.0.0` at the maintainer's
+  request, with the lock on core 3.11.0 (which pulls Leaf 0.14.1). Core 3.11.0's
+  changelog removes `<.aws_region_select>` and the CDN-fallback setting and moves
+  General settings to `/admin/settings/general`; this module uses none of
+  them. `core_pin_conformance_test.exs`, AGENTS.md and the CHANGELOG entry
+  follow the new floor.
 
 ## Gate
 

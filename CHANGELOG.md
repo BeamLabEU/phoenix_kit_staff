@@ -4,14 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## 0.12.0 - 2026-12-05
+## 0.12.0 - 2026-12-06
 
-Needs PhoenixKit 3.5.0 or later. No migration (the chain stays at V1).
+Needs PhoenixKit 3.11.0 or later. No migration (the chain stays at V1).
 
 ### Changed
 
-- **Core pin raised to `>= 3.5.0 and < 4.0.0`** (was `>= 2.65.0`), the floor every PhoenixKit module now shares. A host on an older core upgrades core first (`mix phoenix_kit.update`). The test suite no longer skips the chain and manifest checks on a core without `ModuleChainCheck`; every admitted core has it.
-- Dependencies updated: PhoenixKit 3.10.0 and phoenix_kit_comments 0.8.0 in the lock, db_connection 2.10.3 (security advisory EEF-CVE-2026-133555), Ecto 3.15, Postgrex 0.23, Gettext 1.1 and others. The `phoenix_kit_comments` requirement stays `~> 0.5`, and on comments 0.7 or later the existing `use PhoenixKitComments.Embed` also forwards the thread's `@`/`#` mention typeahead.
+- **Core pin raised to `>= 3.11.0 and < 4.0.0`** (was `>= 2.65.0`). A host on an older core upgrades core first (`mix deps.update phoenix_kit`, then `mix phoenix_kit.update`); core 3.11 needs Leaf 0.14 or later, so a host locked on an older Leaf updates it in the same step. The test suite no longer skips the chain and manifest checks on a core without `ModuleChainCheck`; every admitted core has it.
+- Dependencies updated: PhoenixKit 3.11.0, phoenix_kit_comments 0.8.0 and Leaf 0.14.1 in the lock, db_connection 2.10.3 (security advisory EEF-CVE-2026-133555), Ecto 3.15, Postgrex 0.23, Gettext 1.1 and others. The `phoenix_kit_comments` requirement stays `~> 0.5`, and on comments 0.7 or later the existing `use PhoenixKitComments.Embed` also forwards the thread's `@`/`#` mention typeahead.
 
 ## 0.11.2 - 2026-11-06
 
