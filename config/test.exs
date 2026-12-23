@@ -53,6 +53,6 @@ config :phoenix_kit_staff, PhoenixKitStaff.Test.Endpoint,
   url: [host: "localhost"],
   render_errors: [formats: [html: PhoenixKitStaff.Test.Layouts]]
 
-config :phoenix, :json_library, Jason
+config :phoenix, :json_library, JSON
 
 config :logger, level: :warning
