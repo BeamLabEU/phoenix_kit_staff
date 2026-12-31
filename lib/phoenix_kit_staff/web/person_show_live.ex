@@ -633,24 +633,33 @@ defmodule PhoenixKitStaff.Web.PersonShowLive do
               class="py-6"
             />
           <% else %>
-            <table class="table table-sm">
-              <thead>
-                <tr>
-                  <th>{gettext("Team")}</th>
-                  <th>{gettext("Department")}</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr :for={tm <- @memberships}>
-                  <td>
+            <.table_default
+              id="person-teams-table"
+              size="sm"
+              fit
+              wrapper_class="overflow-x-auto"
+            >
+              <.table_default_header>
+                <.table_default_row>
+                  <.table_default_header_cell lead>{gettext("Team")}</.table_default_header_cell>
+                  <.table_default_header_cell priority={1}>
+                    {gettext("Department")}
+                  </.table_default_header_cell>
+                </.table_default_row>
+              </.table_default_header>
+              <.table_default_body>
+                <.table_default_row :for={tm <- @memberships}>
+                  <.table_default_cell>
                     <.link navigate={Paths.team(tm.team.uuid)} class="link link-hover font-medium">
                       {Team.localized_name(tm.team, @lang)}
                     </.link>
-                  </td>
-                  <td>{Department.localized_name(tm.team.department, @lang)}</td>
-                </tr>
-              </tbody>
-            </table>
+                  </.table_default_cell>
+                  <.table_default_cell>
+                    {Department.localized_name(tm.team.department, @lang)}
+                  </.table_default_cell>
+                </.table_default_row>
+              </.table_default_body>
+            </.table_default>
           <% end %>
       </.form_section>
 
