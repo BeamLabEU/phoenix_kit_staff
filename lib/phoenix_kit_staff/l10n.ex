@@ -78,10 +78,32 @@ defmodule PhoenixKitStaff.L10n do
   """
   @spec language_entry(map(), String.t() | nil) :: map() | String.t() | nil
   def language_entry(entries, lang) when is_map(entries) and is_binary(lang) do
-    Multilang.language_entry(entries, lang, values: :any, siblings: lang != primary_language())
+    wrapped = wrap_entries(entries)
+
+    case Multilang.language_entry(wrapped, lang, siblings: false) || sibling_entry(wrapped, lang) do
+      %{entry: entry} -> entry
+      nil -> nil
+    end
   end
 
   def language_entry(_entries, _lang), do: nil
+
+  # Core 3.15 returns map entries only, so each entry is looked up inside a map.
+  # From the core release with `language_entry/3`'s `values:` option, pass
+  # `values: :any` and drop the wrapping.
+  defp wrap_entries(entries) do
+    for {code, entry} <- entries, is_map(entry) or is_binary(entry), into: %{} do
+      {code, %{entry: entry}}
+    end
+  end
+
+  # The primary language is a settings read, so it is asked for only once the
+  # exact and base codes have both missed.
+  defp sibling_entry(wrapped, _lang) when wrapped == %{}, do: nil
+
+  defp sibling_entry(wrapped, lang) do
+    if lang != primary_language(), do: Multilang.language_entry(wrapped, lang)
+  end
 
   defp primary_language do
     Multilang.primary_language()

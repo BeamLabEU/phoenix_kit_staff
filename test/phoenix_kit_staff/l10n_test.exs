@@ -11,6 +11,8 @@ defmodule PhoenixKitStaff.L10nTest do
 
   use ExUnit.Case, async: true
 
+  alias PhoenixKit.Modules.Languages.DialectMapper
+  alias PhoenixKit.Utils.Multilang
   alias PhoenixKitStaff.L10n
 
   describe "short_month/1" do
@@ -134,10 +136,6 @@ defmodule PhoenixKitStaff.L10nTest do
   end
 
   describe "language_entry/2" do
-    # Core's Multilang.language_entry/3 reads string entries only from the
-    # core release carrying its `values:` option.
-    @describetag :needs_unreleased_core
-
     test "an exact code wins over a base or a sibling" do
       entries = %{"es-ES" => "exact", "es" => "base", "es-MX" => "sibling"}
       assert L10n.language_entry(entries, "es-ES") == "exact"
@@ -153,6 +151,14 @@ defmodule PhoenixKitStaff.L10nTest do
 
     test "a sibling dialect is picked deterministically" do
       assert L10n.language_entry(%{"en-US" => "us", "en-GB" => "gb"}, "en-AU") == "gb"
+    end
+
+    test "a primary-language viewer gets no sibling, only an exact or base entry" do
+      primary = Multilang.primary_language()
+      base = DialectMapper.extract_base(primary)
+
+      assert L10n.language_entry(%{"#{base}-ZZ" => "sibling"}, primary) == nil
+      assert L10n.language_entry(%{base => "base"}, primary) == "base"
     end
 
     test "a field map is an entry as well as a string" do

@@ -11,41 +11,41 @@ msgstr ""
 "Language: et\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:388
+#: lib/phoenix_kit_staff/web/person_show_live.ex:389
 #, elixir-autogen, elixir-format
 msgid "%{date} · age %{age}"
 msgstr "%{date} · vanus %{age}"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:790
+#: lib/phoenix_kit_staff/web/person_form_live.ex:733
 #, elixir-autogen, elixir-format
 msgid "(editable — account not yet claimed)"
 msgstr "(muudetav — kontot pole veel hõivatud)"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:889
-#: lib/phoenix_kit_staff/web/person_form_live.ex:890
-#: lib/phoenix_kit_staff/web/person_form_live.ex:915
+#: lib/phoenix_kit_staff/web/person_form_live.ex:832
+#: lib/phoenix_kit_staff/web/person_form_live.ex:833
+#: lib/phoenix_kit_staff/web/person_form_live.ex:856
 #, elixir-autogen, elixir-format
 msgid "+372 ..."
 msgstr "+372 ..."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:166
+#: lib/phoenix_kit_staff/web/overview_live.ex:163
 #, elixir-autogen, elixir-format
 msgid "1 team"
 msgid_plural "%{count} teams"
 msgstr[0] "1 meeskond"
 msgstr[1] "%{count} meeskonda"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:769
+#: lib/phoenix_kit_staff/web/person_form_live.ex:712
 #, elixir-autogen, elixir-format
 msgid "A short summary about this person"
 msgstr "Lühike kokkuvõte selle inimese kohta"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:55
+#: lib/phoenix_kit_staff/web/person_form_live.ex:44
 #, elixir-autogen, elixir-format
 msgid "Add a new person on staff."
 msgstr "Lisa uus töötaja."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:191
+#: lib/phoenix_kit_staff/web/overview_live.ex:188
 #, elixir-autogen, elixir-format
 msgid "Add a team"
 msgstr "Lisa meeskond"
@@ -62,7 +62,7 @@ msgstr "Lisa töötaja"
 msgid "Adding…"
 msgstr "Lisamine…"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:710
+#: lib/phoenix_kit_staff/web/person_show_live.ex:709
 #, elixir-autogen, elixir-format
 msgid "Admin notes"
 msgstr "Administraatori märkmed"
@@ -72,23 +72,23 @@ msgstr "Administraatori märkmed"
 msgid "An account with that email already exists."
 msgstr "Selle e-postiga konto on juba olemas."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:767
+#: lib/phoenix_kit_staff/web/person_form_live.ex:710
 #, elixir-autogen, elixir-format
 msgid "Bio"
 msgstr "Tutvustus"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:596
+#: lib/phoenix_kit_staff/web/person_show_live.ex:607
 #, elixir-autogen, elixir-format
 msgid "Birthday"
 msgstr "Sünnipäev"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:886
-#: lib/phoenix_kit_staff/web/person_show_live.ex:569
+#: lib/phoenix_kit_staff/web/person_form_live.ex:829
+#: lib/phoenix_kit_staff/web/person_show_live.ex:580
 #, elixir-autogen, elixir-format
 msgid "Contact"
 msgstr "Kontakt"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:908
+#: lib/phoenix_kit_staff/web/person_form_live.ex:849
 #, elixir-autogen, elixir-format
 msgid "Contact's full name"
 msgstr "Kontakti täisnimi"
@@ -120,14 +120,14 @@ msgstr "Töötaja eemaldamine meeskonnast ebaõnnestus."
 msgid "Could not remove staff."
 msgstr "Töötaja eemaldamine ebaõnnestus."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:396
+#: lib/phoenix_kit_staff/web/person_form_live.ex:369
 #, elixir-autogen, elixir-format
 msgid "Could not rename email — %{errors}"
 msgstr "E-posti ümbernimetamine ebaõnnestus — %{errors}"
 
 #: lib/phoenix_kit_staff/web/department_form_live.ex:213
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1077
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:565
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1017
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:567
 #: lib/phoenix_kit_staff/web/team_form_live.ex:248
 #, elixir-autogen, elixir-format
 msgid "Create"
@@ -149,12 +149,12 @@ msgid "Create one"
 msgstr "Loo üks"
 
 #: lib/phoenix_kit_staff/web/departments_live.ex:109
-#: lib/phoenix_kit_staff/web/overview_live.ex:152
+#: lib/phoenix_kit_staff/web/overview_live.ex:149
 #, elixir-autogen, elixir-format
 msgid "Create your first department"
 msgstr "Loo oma esimene osakond"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:897
+#: lib/phoenix_kit_staff/web/person_form_live.ex:838
 #, elixir-autogen, elixir-format
 msgid "Date of birth"
 msgstr "Sünniaeg"
@@ -170,9 +170,9 @@ msgstr ""
 msgid "Delete team %{name}? This removes all memberships."
 msgstr "Kustutada meeskond %{name}? See eemaldab kõik liikmesused."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:74
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:323
-#: lib/phoenix_kit_staff/web/person_show_live.ex:646
+#: lib/phoenix_kit_staff/web/overview_live.ex:71
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:310
+#: lib/phoenix_kit_staff/web/person_show_live.ex:651
 #: lib/phoenix_kit_staff/web/team_form_live.ex:192
 #: lib/phoenix_kit_staff/web/team_show_live.ex:168
 #: lib/phoenix_kit_staff/web/teams_live.ex:95
@@ -206,12 +206,12 @@ msgstr "Osakond uuendatud."
 #: lib/phoenix_kit_staff/web/department_form_live.ex:52
 #: lib/phoenix_kit_staff/web/department_show_live.ex:44
 #: lib/phoenix_kit_staff/web/departments_live.ex:22
-#: lib/phoenix_kit_staff/web/overview_live.ex:90
+#: lib/phoenix_kit_staff/web/overview_live.ex:87
 #, elixir-autogen, elixir-format
 msgid "Departments"
 msgstr "Osakonnad"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:29
+#: lib/phoenix_kit_staff/web/overview_live.ex:27
 #, elixir-autogen, elixir-format
 msgid "Departments, teams, and the people in them."
 msgstr "Osakonnad, meeskonnad ja nende inimesed."
@@ -221,23 +221,23 @@ msgstr "Osakonnad, meeskonnad ja nende inimesed."
 msgid "Email is required."
 msgstr "E-post on kohustuslik."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:905
-#: lib/phoenix_kit_staff/web/person_show_live.ex:604
+#: lib/phoenix_kit_staff/web/person_form_live.ex:846
+#: lib/phoenix_kit_staff/web/person_show_live.ex:615
 #, elixir-autogen, elixir-format
 msgid "Emergency contact"
 msgstr "Hädaolukorra kontakt"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:789
+#: lib/phoenix_kit_staff/web/person_show_live.ex:788
 #, elixir-autogen, elixir-format
 msgid "Employment"
 msgstr "Töösuhe"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:309
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:296
 #, elixir-autogen, elixir-format
 msgid "Employment type"
 msgstr "Töösuhte tüüp"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:339
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:326
 #, elixir-autogen, elixir-format
 msgid "End date"
 msgstr "Lõppkuupäev"
@@ -247,7 +247,7 @@ msgstr "Lõppkuupäev"
 msgid "Everyone on staff, linked to their PhoenixKit user."
 msgstr "Kõik töötajad, seotud oma PhoenixKiti kasutajaga."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:814
+#: lib/phoenix_kit_staff/web/person_form_live.ex:757
 #, elixir-autogen, elixir-format
 msgid "Existing accounts suggested. Typing a new email creates an unregistered placeholder — they'll claim it on signup or OAuth login."
 msgstr ""
@@ -255,17 +255,17 @@ msgstr ""
 "registreerimata kohatäitekonto — selle saab hõivata registreerudes või "
 "OAuthiga sisse logides."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:859
+#: lib/phoenix_kit_staff/web/person_form_live.ex:802
 #, elixir-autogen, elixir-format
 msgid "Full name"
 msgstr "Täisnimi"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:241
+#: lib/phoenix_kit_staff/web/overview_live.ex:238
 #, elixir-autogen, elixir-format
 msgid "In department, not on any team"
 msgstr "Osakonnas, kuid mitte üheski meeskonnas"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:315
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:302
 #, elixir-autogen, elixir-format
 msgid "Job title"
 msgstr "Ametinimetus"
@@ -281,7 +281,7 @@ msgstr "Uus osakond"
 #: lib/phoenix_kit_staff/web/people_live.ex:369
 #: lib/phoenix_kit_staff/web/people_live.ex:370
 #: lib/phoenix_kit_staff/web/people_live.ex:373
-#: lib/phoenix_kit_staff/web/person_form_live.ex:54
+#: lib/phoenix_kit_staff/web/person_form_live.ex:43
 #, elixir-autogen, elixir-format
 msgid "New staff"
 msgstr "Uus töötaja"
@@ -296,7 +296,7 @@ msgid "New team"
 msgstr "Uus meeskond"
 
 #: lib/phoenix_kit_staff/web/departments_live.ex:106
-#: lib/phoenix_kit_staff/web/overview_live.ex:148
+#: lib/phoenix_kit_staff/web/overview_live.ex:145
 #, elixir-autogen, elixir-format
 msgid "No departments yet."
 msgstr "Osakondi veel pole."
@@ -311,7 +311,7 @@ msgstr "Ükski töötaja ei vasta."
 msgid "No staff on this team yet."
 msgstr "Selles meeskonnas pole veel töötajaid."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:220
+#: lib/phoenix_kit_staff/web/overview_live.ex:217
 #, elixir-autogen, elixir-format
 msgid "No staff on this team."
 msgstr "Selles meeskonnas pole töötajaid."
@@ -321,7 +321,7 @@ msgstr "Selles meeskonnas pole töötajaid."
 msgid "No teams in this department yet."
 msgstr "Selles osakonnas pole veel meeskondi."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:190
+#: lib/phoenix_kit_staff/web/overview_live.ex:187
 #, elixir-autogen, elixir-format
 msgid "No teams or staff yet."
 msgstr "Meeskondi ega töötajaid veel pole."
@@ -331,37 +331,36 @@ msgstr "Meeskondi ega töötajaid veel pole."
 msgid "No teams yet."
 msgstr "Meeskondi veel pole."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:464
-#: lib/phoenix_kit_staff/web/person_form_live.ex:820
+#: lib/phoenix_kit_staff/web/person_form_live.ex:763
 #, elixir-autogen, elixir-format
 msgid "Not a valid email."
 msgstr "Vigane e-posti aadress."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:632
+#: lib/phoenix_kit_staff/web/person_show_live.ex:643
 #, elixir-autogen, elixir-format
 msgid "Not on any teams yet."
 msgstr "Veel mitte üheski meeskonnas."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:895
-#: lib/phoenix_kit_staff/web/person_show_live.ex:594
+#: lib/phoenix_kit_staff/web/person_form_live.ex:836
+#: lib/phoenix_kit_staff/web/person_show_live.ex:605
 #, elixir-autogen, elixir-format
 msgid "Personal"
 msgstr "Isiklik"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:900
-#: lib/phoenix_kit_staff/web/person_show_live.ex:574
+#: lib/phoenix_kit_staff/web/person_form_live.ex:841
+#: lib/phoenix_kit_staff/web/person_show_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Personal email"
 msgstr "Isiklik e-post"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:890
-#: lib/phoenix_kit_staff/web/person_show_live.ex:586
+#: lib/phoenix_kit_staff/web/person_form_live.ex:833
+#: lib/phoenix_kit_staff/web/person_show_live.ex:597
 #, elixir-autogen, elixir-format
 msgid "Personal phone"
 msgstr "Isiklik telefon"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:915
-#: lib/phoenix_kit_staff/web/person_show_live.ex:615
+#: lib/phoenix_kit_staff/web/person_form_live.ex:856
+#: lib/phoenix_kit_staff/web/person_show_live.ex:626
 #, elixir-autogen, elixir-format
 msgid "Phone"
 msgstr "Telefon"
@@ -382,8 +381,8 @@ msgstr "Peamine osak."
 msgid "Record not found."
 msgstr "Kirjet ei leitud."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:911
-#: lib/phoenix_kit_staff/web/person_show_live.ex:611
+#: lib/phoenix_kit_staff/web/person_form_live.ex:852
+#: lib/phoenix_kit_staff/web/person_show_live.ex:622
 #, elixir-autogen, elixir-format
 msgid "Relationship"
 msgstr "Suhe"
@@ -410,9 +409,9 @@ msgstr "Vali osakond"
 msgid "Select staff"
 msgstr "Vali töötaja"
 
-#: lib/phoenix_kit_staff.ex:37
-#: lib/phoenix_kit_staff/web/person_form_live.ex:918
-#: lib/phoenix_kit_staff/web/person_show_live.ex:671
+#: lib/phoenix_kit_staff.ex:35
+#: lib/phoenix_kit_staff/web/person_form_live.ex:858
+#: lib/phoenix_kit_staff/web/person_show_live.ex:670
 #: lib/phoenix_kit_staff/web/skill_form_live.ex:57
 #: lib/phoenix_kit_staff/web/skill_form_live.ex:81
 #: lib/phoenix_kit_staff/web/skill_show_live.ex:52
@@ -432,26 +431,26 @@ msgstr "Midagi läks valesti. Palun proovi uuesti."
 msgid "Staff added."
 msgstr "Töötaja lisatud."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:524
+#: lib/phoenix_kit_staff/web/person_form_live.ex:467
 #, elixir-autogen, elixir-format
 msgid "Staff created for %{email}, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 "Töötaja loodi e-postiga %{email}, kuid teda ei õnnestunud valitud meeskonda "
 "lisada. Palun lisa ta meeskonna lehelt."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:534
+#: lib/phoenix_kit_staff/web/person_form_live.ex:477
 #, elixir-autogen, elixir-format
 msgid "Staff created, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 "Töötaja loodi, kuid teda ei õnnestunud valitud meeskonda lisada. Palun lisa "
 "ta meeskonna lehelt."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:530
+#: lib/phoenix_kit_staff/web/person_form_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Staff created."
 msgstr "Töötaja loodud."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:516
+#: lib/phoenix_kit_staff/web/person_form_live.ex:459
 #, elixir-autogen, elixir-format
 msgid "Staff created. %{email} can claim their account by signing up or logging in via OAuth."
 msgstr ""
@@ -459,9 +458,9 @@ msgstr ""
 "sisse logides."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:187
-#: lib/phoenix_kit_staff/web/person_form_live.ex:76
-#: lib/phoenix_kit_staff/web/person_form_live.ex:409
-#: lib/phoenix_kit_staff/web/person_show_live.ex:33
+#: lib/phoenix_kit_staff/web/person_form_live.ex:65
+#: lib/phoenix_kit_staff/web/person_form_live.ex:382
+#: lib/phoenix_kit_staff/web/person_show_live.ex:31
 #, elixir-autogen, elixir-format
 msgid "Staff not found."
 msgstr "Töötajat ei leitud."
@@ -472,27 +471,27 @@ msgstr "Töötajat ei leitud."
 msgid "Staff removed."
 msgstr "Töötaja eemaldatud."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:543
+#: lib/phoenix_kit_staff/web/person_form_live.ex:486
 #, elixir-autogen, elixir-format
 msgid "Staff updated, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 "Töötaja andmed uuendati, kuid teda ei õnnestunud valitud meeskonda lisada. "
 "Palun lisa ta meeskonna lehelt."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:539
+#: lib/phoenix_kit_staff/web/person_form_live.ex:482
 #, elixir-autogen, elixir-format
 msgid "Staff updated."
 msgstr "Töötaja andmed uuendatud."
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:336
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:323
 #, elixir-autogen, elixir-format
 msgid "Start date"
 msgstr "Alguskuupäev"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:77
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:329
-#: lib/phoenix_kit_staff/web/person_form_live.ex:879
-#: lib/phoenix_kit_staff/web/person_show_live.ex:644
+#: lib/phoenix_kit_staff/web/overview_live.ex:74
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:316
+#: lib/phoenix_kit_staff/web/person_form_live.ex:822
+#: lib/phoenix_kit_staff/web/person_show_live.ex:650
 #, elixir-autogen, elixir-format
 msgid "Team"
 msgstr "Meeskond"
@@ -521,8 +520,8 @@ msgstr "Meeskond uuendatud."
 
 #: lib/phoenix_kit_staff/web/department_show_live.ex:88
 #: lib/phoenix_kit_staff/web/departments_live.ex:97
-#: lib/phoenix_kit_staff/web/overview_live.ex:98
-#: lib/phoenix_kit_staff/web/person_show_live.ex:628
+#: lib/phoenix_kit_staff/web/overview_live.ex:95
+#: lib/phoenix_kit_staff/web/person_show_live.ex:639
 #: lib/phoenix_kit_staff/web/team_form_live.ex:41
 #: lib/phoenix_kit_staff/web/team_form_live.ex:64
 #: lib/phoenix_kit_staff/web/team_show_live.ex:45
@@ -536,7 +535,7 @@ msgstr "Meeskonnad"
 msgid "Teams across all departments."
 msgstr "Meeskonnad kõigis osakondades."
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:267
+#: lib/phoenix_kit_staff/web/overview_live.ex:264
 #, elixir-autogen, elixir-format
 msgid "These staff have no primary department and aren't on any team."
 msgstr "Neil töötajatel pole peamist osakonda ega kuulu nad ühtegi meeskonda."
@@ -546,7 +545,7 @@ msgstr "Neil töötajatel pole peamist osakonda ega kuulu nad ühtegi meeskonda.
 msgid "This department was deleted."
 msgstr "See osakond kustutati."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:154
+#: lib/phoenix_kit_staff/web/person_show_live.ex:151
 #, elixir-autogen, elixir-format
 msgid "This staff member was deleted."
 msgstr "See töötaja kustutati."
@@ -556,7 +555,7 @@ msgstr "See töötaja kustutati."
 msgid "This team was deleted."
 msgstr "See meeskond kustutati."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:824
+#: lib/phoenix_kit_staff/web/person_form_live.ex:767
 #, elixir-autogen, elixir-format
 msgid "This user already has a staff profile."
 msgstr "Sellel kasutajal on juba töötajaprofiil."
@@ -571,17 +570,17 @@ msgstr "See kasutaja on oma konto juba hõivanud — e-posti ei saa siin muuta."
 msgid "Top-level organizational units."
 msgstr "Ülemise taseme organisatsiooniüksused."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:799
+#: lib/phoenix_kit_staff/web/person_form_live.ex:742
 #, elixir-autogen, elixir-format
 msgid "Type or pick an email"
 msgstr "Sisesta või vali e-post"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:264
+#: lib/phoenix_kit_staff/web/overview_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "Unassigned staff"
 msgstr "Määramata töötajad"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:118
+#: lib/phoenix_kit_staff/web/overview_live.ex:115
 #, elixir-autogen, elixir-format
 msgid "Upcoming birthdays"
 msgstr "Eelseisvad sünnipäevad"
@@ -591,7 +590,7 @@ msgstr "Eelseisvad sünnipäevad"
 msgid "Update department details."
 msgstr "Uuenda osakonna andmeid."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:99
+#: lib/phoenix_kit_staff/web/person_form_live.ex:88
 #, elixir-autogen, elixir-format
 msgid "Update staff profile."
 msgstr "Uuenda töötajaprofiili."
@@ -601,33 +600,33 @@ msgstr "Uuenda töötajaprofiili."
 msgid "Update team details."
 msgstr "Uuenda meeskonna andmeid."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:834
+#: lib/phoenix_kit_staff/web/person_form_live.ex:777
 #, elixir-autogen, elixir-format
 msgid "Will create a placeholder account — person claims it on signup."
 msgstr "Loob kohatäitekonto — inimene hõivab selle registreerudes."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:829
+#: lib/phoenix_kit_staff/web/person_form_live.ex:772
 #, elixir-autogen, elixir-format
 msgid "Will link to existing account."
 msgstr "Seob olemasoleva kontoga."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:571
+#: lib/phoenix_kit_staff/web/person_show_live.ex:582
 #, elixir-autogen, elixir-format
 msgid "Work email"
 msgstr "Töö e-post"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:347
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:334
 #, elixir-autogen, elixir-format
 msgid "Work location"
 msgstr "Töökoht"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:889
-#: lib/phoenix_kit_staff/web/person_show_live.ex:582
+#: lib/phoenix_kit_staff/web/person_form_live.ex:832
+#: lib/phoenix_kit_staff/web/person_show_live.ex:593
 #, elixir-autogen, elixir-format
 msgid "Work phone"
 msgstr "Töötelefon"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:816
+#: lib/phoenix_kit_staff/web/person_form_live.ex:759
 #, elixir-autogen, elixir-format
 msgid "You can rename a placeholder account while nobody has claimed it yet."
 msgstr ""
@@ -638,32 +637,32 @@ msgstr ""
 msgid "You need at least one department first."
 msgstr "Esmalt on vaja vähemalt üht osakonda."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:860
+#: lib/phoenix_kit_staff/web/person_form_live.ex:803
 #, elixir-autogen, elixir-format
 msgid "e.g. Jane Smith"
 msgstr "nt Jane Smith"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:316
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:303
 #, elixir-autogen, elixir-format
 msgid "e.g. Senior Engineer"
 msgstr "nt vaneminsener"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:912
+#: lib/phoenix_kit_staff/web/person_form_live.ex:853
 #, elixir-autogen, elixir-format
 msgid "e.g. spouse, parent"
 msgstr "nt abikaasa, vanem"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:134
+#: lib/phoenix_kit_staff/web/overview_live.ex:131
 #, elixir-autogen, elixir-format
 msgid "in %{days}d (%{date})"
 msgstr "%{days} päeva pärast (%{date})"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:844
+#: lib/phoenix_kit_staff/web/person_form_live.ex:787
 #, elixir-autogen, elixir-format
 msgid "locked"
 msgstr "lukus"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:902
+#: lib/phoenix_kit_staff/web/person_form_live.ex:843
 #, elixir-autogen, elixir-format
 msgid "non-work email"
 msgstr "mittetöö e-post"
@@ -673,76 +672,76 @@ msgstr "mittetöö e-post"
 msgid "search by name or email"
 msgstr "otsi nime või e-posti järgi"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:132
+#: lib/phoenix_kit_staff/web/overview_live.ex:129
 #, elixir-autogen, elixir-format
 msgid "tomorrow"
 msgstr "homme"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:384
+#: lib/phoenix_kit_staff/web/person_show_live.ex:385
 #, elixir-autogen, elixir-format
 msgid "🎂 in 1 day"
 msgid_plural "🎂 in %{count} days"
 msgstr[0] "🎂 1 päeva pärast"
 msgstr[1] "🎂 %{count} päeva pärast"
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:130
-#: lib/phoenix_kit_staff/web/person_show_live.ex:383
+#: lib/phoenix_kit_staff/web/overview_live.ex:127
+#: lib/phoenix_kit_staff/web/person_show_live.ex:384
 #, elixir-autogen, elixir-format
 msgid "🎂 today!"
 msgstr "🎂 täna!"
 
-#: lib/phoenix_kit_staff.ex:32
+#: lib/phoenix_kit_staff.ex:30
 #, elixir-autogen, elixir-format
 msgid "Edit Department"
 msgstr "Muuda osakonda"
 
-#: lib/phoenix_kit_staff.ex:36
+#: lib/phoenix_kit_staff.ex:34
 #, elixir-autogen, elixir-format
 msgid "Edit Staff"
 msgstr "Muuda töötajat"
 
-#: lib/phoenix_kit_staff.ex:34
+#: lib/phoenix_kit_staff.ex:32
 #, elixir-autogen, elixir-format
 msgid "Edit Team"
 msgstr "Muuda meeskonda"
 
-#: lib/phoenix_kit_staff.ex:31
+#: lib/phoenix_kit_staff.ex:29
 #, elixir-autogen, elixir-format
 msgid "New Department"
 msgstr "Uus osakond"
 
-#: lib/phoenix_kit_staff.ex:35
+#: lib/phoenix_kit_staff.ex:33
 #, elixir-autogen, elixir-format
 msgid "New Staff"
 msgstr "Uus töötaja"
 
-#: lib/phoenix_kit_staff.ex:33
+#: lib/phoenix_kit_staff.ex:31
 #, elixir-autogen, elixir-format
 msgid "New Team"
 msgstr "Uus meeskond"
 
-#: lib/phoenix_kit_staff.ex:30
-#: lib/phoenix_kit_staff/web/overview_live.ex:28
-#: lib/phoenix_kit_staff/web/person_show_live.ex:788
+#: lib/phoenix_kit_staff.ex:28
+#: lib/phoenix_kit_staff/web/overview_live.ex:26
+#: lib/phoenix_kit_staff/web/person_show_live.ex:787
 #, elixir-autogen, elixir-format
 msgid "Overview"
 msgstr "Ülevaade"
 
-#: lib/phoenix_kit_staff.ex:29
-#: lib/phoenix_kit_staff/web/helpers.ex:131
+#: lib/phoenix_kit_staff.ex:27
+#: lib/phoenix_kit_staff/web/helpers.ex:49
 #: lib/phoenix_kit_staff/web/people_live.ex:37
 #, elixir-autogen, elixir-format
 msgid "Staff"
 msgstr "Töötajad"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:323
+#: lib/phoenix_kit_staff/web/person_form_live.ex:293
 #, elixir-autogen, elixir-format
 msgid "A trashed staff profile already exists for this email — restore it instead of creating a new one."
 msgstr ""
 "Selle e-posti jaoks on juba prügikastis töötajaprofiil — taasta see uue "
 "loomise asemel."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:797
+#: lib/phoenix_kit_staff/web/person_show_live.ex:796
 #, elixir-autogen, elixir-format
 msgid "Comments"
 msgstr "Kommentaarid"
@@ -753,17 +752,17 @@ msgid "Could not delete skill."
 msgstr "Oskust ei õnnestunud kustutada."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:256
-#: lib/phoenix_kit_staff/web/person_show_live.ex:341
+#: lib/phoenix_kit_staff/web/person_show_live.ex:342
 #, elixir-autogen, elixir-format
 msgid "Could not delete staff."
 msgstr "Töötajat ei õnnestunud kustutada."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:282
+#: lib/phoenix_kit_staff/web/person_show_live.ex:279
 #, elixir-autogen, elixir-format
 msgid "Could not move staff to trash."
 msgstr "Töötajat ei õnnestunud prügikasti liigutada."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:303
+#: lib/phoenix_kit_staff/web/person_show_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "Could not restore staff."
 msgstr "Töötajat ei õnnestunud taastada."
@@ -782,7 +781,7 @@ msgstr "Loo uus oskus."
 #: lib/phoenix_kit_staff/web/people_live.ex:432
 #: lib/phoenix_kit_staff/web/people_live.ex:471
 #: lib/phoenix_kit_staff/web/people_live.ex:472
-#: lib/phoenix_kit_staff/web/person_show_live.ex:472
+#: lib/phoenix_kit_staff/web/person_show_live.ex:483
 #, elixir-autogen, elixir-format
 msgid "Delete permanently"
 msgstr "Kustuta jäädavalt"
@@ -793,12 +792,12 @@ msgid "Delete skill %{name}? It will be removed from %{count} people."
 msgstr "Kustuta oskus %{name}? See eemaldatakse %{count} inimeselt."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:429
-#: lib/phoenix_kit_staff/web/person_show_live.ex:469
+#: lib/phoenix_kit_staff/web/person_show_live.ex:480
 #, elixir-autogen, elixir-format
 msgid "Deleting…"
 msgstr "Kustutan…"
 
-#: lib/phoenix_kit_staff.ex:39
+#: lib/phoenix_kit_staff.ex:37
 #, elixir-autogen, elixir-format
 msgid "Edit Skill"
 msgstr "Muuda oskust"
@@ -809,7 +808,7 @@ msgid "Level"
 msgstr "Tase"
 
 #: lib/phoenix_kit_staff/web/people_live.ex:452
-#: lib/phoenix_kit_staff/web/person_show_live.ex:485
+#: lib/phoenix_kit_staff/web/person_show_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Move this staff to the trash? The user account stays; restore anytime from the Trash filter."
 msgstr ""
@@ -818,7 +817,7 @@ msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:357
 #: lib/phoenix_kit_staff/web/people_live.ex:454
-#: lib/phoenix_kit_staff/web/person_show_live.ex:487
+#: lib/phoenix_kit_staff/web/person_show_live.ex:498
 #, elixir-autogen, elixir-format
 msgid "Move to trash"
 msgstr "Liiguta prügikasti"
@@ -831,12 +830,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:451
-#: lib/phoenix_kit_staff/web/person_show_live.ex:484
+#: lib/phoenix_kit_staff/web/person_show_live.ex:495
 #, elixir-autogen, elixir-format
 msgid "Moving…"
 msgstr "Liigutan…"
 
-#: lib/phoenix_kit_staff.ex:38
+#: lib/phoenix_kit_staff.ex:36
 #, elixir-autogen, elixir-format
 msgid "New Skill"
 msgstr "Uus oskus"
@@ -854,7 +853,7 @@ msgstr "Uus oskus"
 msgid "No one has this skill yet."
 msgstr "Kellelgi pole veel seda oskust."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:681
+#: lib/phoenix_kit_staff/web/person_show_live.ex:680
 #, elixir-autogen, elixir-format
 msgid "No skills assigned yet."
 msgstr "Ühtegi oskust pole veel määratud."
@@ -877,7 +876,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:430
-#: lib/phoenix_kit_staff/web/person_show_live.ex:470
+#: lib/phoenix_kit_staff/web/person_show_live.ex:481
 #, elixir-autogen, elixir-format
 msgid "Permanently delete this staff? This cannot be undone and will clear their project-assignment links."
 msgstr ""
@@ -898,13 +897,13 @@ msgstr "Eemalda see oskus sellelt inimeselt?"
 
 #: lib/phoenix_kit_staff/web/people_live.ex:338
 #: lib/phoenix_kit_staff/web/people_live.ex:422
-#: lib/phoenix_kit_staff/web/person_show_live.ex:461
+#: lib/phoenix_kit_staff/web/person_show_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Restore"
 msgstr "Taasta"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:85
-#: lib/phoenix_kit_staff/web/person_form_live.ex:415
+#: lib/phoenix_kit_staff/web/person_form_live.ex:74
+#: lib/phoenix_kit_staff/web/person_form_live.ex:388
 #, elixir-autogen, elixir-format
 msgid "Restore this staff before editing."
 msgstr "Taasta see töötaja enne muutmist."
@@ -917,7 +916,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:420
-#: lib/phoenix_kit_staff/web/person_show_live.ex:459
+#: lib/phoenix_kit_staff/web/person_show_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Restoring…"
 msgstr "Taastan…"
@@ -927,7 +926,7 @@ msgstr "Taastan…"
 msgid "Select all staff"
 msgstr "Vali kõik töötajad"
 
-#: lib/phoenix_kit_staff.ex:40
+#: lib/phoenix_kit_staff.ex:38
 #, elixir-autogen, elixir-format
 msgid "Skill"
 msgstr "Oskus"
@@ -966,19 +965,19 @@ msgstr ""
 "Mõned töötajad on mujal endiselt viidatud ja neid ei saanud kustutada."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:203
-#: lib/phoenix_kit_staff/web/person_show_live.ex:279
+#: lib/phoenix_kit_staff/web/person_show_live.ex:276
 #, elixir-autogen, elixir-format
 msgid "Staff moved to trash."
 msgstr "Töötaja liigutatud prügikasti."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:239
-#: lib/phoenix_kit_staff/web/person_show_live.ex:322
+#: lib/phoenix_kit_staff/web/person_show_live.ex:323
 #, elixir-autogen, elixir-format
 msgid "Staff permanently deleted."
 msgstr "Töötaja kustutatud jäädavalt."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:221
-#: lib/phoenix_kit_staff/web/person_show_live.ex:300
+#: lib/phoenix_kit_staff/web/person_show_live.ex:297
 #, elixir-autogen, elixir-format
 msgid "Staff restored."
 msgstr "Töötaja taastatud."
@@ -998,14 +997,14 @@ msgstr "See oskus kustutati."
 msgid "This staff is already in the trash."
 msgstr "See töötaja on juba prügikastis."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:514
+#: lib/phoenix_kit_staff/web/person_show_live.ex:525
 #, elixir-autogen, elixir-format
 msgid "This staff is in the trash. Restore to bring them back to the active roster."
 msgstr ""
 "See töötaja on prügikastis. Taasta, et tuua ta aktiivsesse nimekirja tagasi."
 
 #: lib/phoenix_kit_staff/web/people_live.ex:245
-#: lib/phoenix_kit_staff/web/person_show_live.ex:330
+#: lib/phoenix_kit_staff/web/person_show_live.ex:331
 #, elixir-autogen, elixir-format
 msgid "This staff is still referenced elsewhere and couldn't be deleted."
 msgstr "See töötaja on mujal endiselt viidatud ja teda ei saanud kustutada."
@@ -1040,57 +1039,57 @@ msgstr "Uuenda oskuse andmeid."
 msgid "selected"
 msgstr "valitud"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:684
+#: lib/phoenix_kit_staff/web/person_show_live.ex:683
 #, elixir-autogen, elixir-format
 msgid "Add skills"
 msgstr "Lisa oskusi"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:676
+#: lib/phoenix_kit_staff/web/person_show_live.ex:675
 #, elixir-autogen, elixir-format
 msgid "Manage"
 msgstr "Halda"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1039
+#: lib/phoenix_kit_staff/web/person_form_live.ex:979
 #, elixir-autogen, elixir-format
 msgid "Type to search skills…"
 msgstr "Otsi oskusi…"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:939
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1023
+#: lib/phoenix_kit_staff/web/person_form_live.ex:879
+#: lib/phoenix_kit_staff/web/person_form_live.ex:963
 #, elixir-autogen, elixir-format
 msgid "Add a skill"
 msgstr "Lisa oskus"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:949
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1017
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1030
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1063
+#: lib/phoenix_kit_staff/web/person_form_live.ex:889
+#: lib/phoenix_kit_staff/web/person_form_live.ex:957
+#: lib/phoenix_kit_staff/web/person_form_live.ex:970
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1003
 #, elixir-autogen, elixir-format
 msgid "Add / edit skills"
 msgstr "Lisa / muuda oskusi"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1056
+#: lib/phoenix_kit_staff/web/person_form_live.ex:996
 #, elixir-autogen, elixir-format
 msgid "No matching skills."
 msgstr "Sobivaid oskusi pole."
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:942
+#: lib/phoenix_kit_staff/web/person_form_live.ex:882
 #, elixir-autogen, elixir-format
 msgid "No skills have been created yet."
 msgstr "Ühtegi oskust pole veel loodud."
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:536
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:538
 #, elixir-autogen, elixir-format
 msgid "Add level"
 msgstr "Lisa tase"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:553
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:555
 #, elixir-autogen, elixir-format
 msgid "Add standard levels"
 msgstr "Lisa standardtasemed"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:511
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:512
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:513
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "Level name"
 msgstr "Taseme nimi"
@@ -1100,17 +1099,18 @@ msgstr "Taseme nimi"
 msgid "optional"
 msgstr "valikuline"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1010
+#: lib/phoenix_kit_staff/web/person_form_live.ex:950
 #, elixir-autogen, elixir-format
 msgid "All available skills are added."
 msgstr "Kõik saadaolevad oskused on lisatud."
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:545
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:547
 #, elixir-autogen, elixir-format
 msgid "Add selector"
 msgstr "Lisa rühm"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:501
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:453
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:503
 #, elixir-autogen, elixir-format
 msgid "Drag to reorder"
 msgstr "Lohista ümberjärjestamiseks"
@@ -1120,7 +1120,7 @@ msgstr "Lohista ümberjärjestamiseks"
 msgid "Level selectors"
 msgstr "Tasemerühmad"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:476
 #, elixir-autogen, elixir-format
 msgid "Multiple"
 msgstr "Mitu"
@@ -1130,93 +1130,93 @@ msgstr "Mitu"
 msgid "No selectors — this skill is assigned with no level. Add a selector (e.g. Proficiency, Difficulty), or leave empty."
 msgstr "Rühmasid pole — see oskus määratakse tasemeta. Lisa rühm (nt Oskustase, Raskusaste) või jäta tühjaks."
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:472
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "On: multiple options can be selected at once. Off: a single option."
 msgstr "Sees: korraga saab valida mitu valikut. Väljas: ainult üks valik."
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:462
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Selector name"
 msgstr "Rühma nimi"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:461
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:463
 #, elixir-autogen, elixir-format
 msgid "Selector name (e.g. Proficiency)"
 msgstr "Rühma nimi (nt Oskustase)"
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:476
 #, elixir-autogen, elixir-format
 msgid "Single"
 msgstr "Üks"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:272
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:259
 #, elixir-autogen, elixir-format
 msgid "(untitled role)"
 msgstr "(nimeta roll)"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:288
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:384
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:275
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:371
 #, elixir-autogen, elixir-format
 msgid "Add employment"
 msgstr "Lisa töösuhe"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:405
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:392
 #, elixir-autogen, elixir-format
 msgid "Current"
 msgstr "Praegune"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:288
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:275
 #, elixir-autogen, elixir-format
 msgid "Edit employment"
 msgstr "Muuda töösuhet"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:375
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:362
 #, elixir-autogen, elixir-format
 msgid "Employment history"
 msgstr "Töösuhte ajalugu"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:438
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:425
 #, elixir-autogen, elixir-format
 msgid "End now"
 msgstr "Lõpeta nüüd"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:439
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:426
 #, elixir-autogen, elixir-format
 msgid "End this role today"
 msgstr "Lõpeta see roll täna"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:352
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:339
 #, elixir-autogen, elixir-format
 msgid "Notes"
 msgstr "Märkmed"
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:874
+#: lib/phoenix_kit_staff/web/person_form_live.ex:817
 #, elixir-autogen, elixir-format
 msgid "Organization"
 msgstr "Organisatsioon"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:449
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:436
 #, elixir-autogen, elixir-format
 msgid "Remove this employment record?"
 msgstr "Eemaldada see töösuhte kirje?"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:267
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:254
 #, elixir-autogen, elixir-format
 msgid "no dates"
 msgstr "kuupäevadeta"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:265
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:252
 #, elixir-autogen, elixir-format
 msgid "present"
 msgstr "praeguseni"
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:391
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:378
 #, elixir-autogen, elixir-format
 msgid "No employment recorded yet."
 msgstr "Töösuhteid pole veel lisatud."
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:292
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:279
 #, elixir-autogen, elixir-format
 msgid "Carried over from %{role}, starting today — adjust the dates and change whatever differs."
 msgstr "Üle kantud rollist %{role}, algusega täna — kohanda kuupäevi ja muuda, mis erineb."
@@ -1271,8 +1271,8 @@ msgstr "Töösuhe eemaldatud"
 msgid "Employment updated"
 msgstr "Töösuhe uuendatud"
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:99
-#: lib/phoenix_kit_staff/web/person_show_live.ex:795
+#: lib/phoenix_kit_staff/web/person_events_component.ex:116
+#: lib/phoenix_kit_staff/web/person_show_live.ex:794
 #, elixir-autogen, elixir-format
 msgid "Events"
 msgstr "Sündmused"
@@ -1283,7 +1283,7 @@ msgid "File removed"
 msgstr "Fail eemaldatud"
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:267
-#: lib/phoenix_kit_staff/web/person_show_live.ex:792
+#: lib/phoenix_kit_staff/web/person_show_live.ex:791
 #, elixir-autogen, elixir-format
 msgid "Files"
 msgstr "Failid"
@@ -1294,7 +1294,7 @@ msgid "Image removed"
 msgstr "Pilt eemaldatud"
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:267
-#: lib/phoenix_kit_staff/web/person_show_live.ex:793
+#: lib/phoenix_kit_staff/web/person_show_live.ex:792
 #, elixir-autogen, elixir-format
 msgid "Images"
 msgstr "Pildid"
@@ -1304,7 +1304,7 @@ msgstr "Pildid"
 msgid "Moved to trash"
 msgstr "Visatud prügikasti"
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:110
+#: lib/phoenix_kit_staff/web/person_events_component.ex:127
 #, elixir-autogen, elixir-format
 msgid "No activity recorded for this person yet."
 msgstr "Selle inimese kohta pole veel tegevusi."
@@ -1319,7 +1319,7 @@ msgstr "Faile veel pole."
 msgid "No images yet."
 msgstr "Pilte veel pole."
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:145
+#: lib/phoenix_kit_staff/web/person_events_component.ex:162
 #, elixir-autogen, elixir-format
 msgid "Page %{page} of %{total}"
 msgstr "Lehekülg %{page} / %{total}"
@@ -1407,12 +1407,26 @@ msgid_plural "Only images can be added here — skipped %{count} non-image files
 msgstr[0] "Siia saab lisada ainult pilte — %{count} muu fail jäeti vahele."
 msgstr[1] "Siia saab lisada ainult pilte — %{count} muud faili jäeti vahele."
 
+#: lib/phoenix_kit_staff/web/person_events_component.ex:100
+#, elixir-autogen, elixir-format
+msgid "%{count} day ago"
+msgid_plural "%{count} days ago"
+msgstr[0] "%{count} päev tagasi"
+msgstr[1] "%{count} päeva tagasi"
+
 #: lib/phoenix_kit_staff/activity_labels.ex:97
 #, elixir-autogen, elixir-format
 msgid "%{count} file"
 msgid_plural "%{count} files"
 msgstr[0] "%{count} fail"
 msgstr[1] "%{count} faili"
+
+#: lib/phoenix_kit_staff/web/person_events_component.ex:97
+#, elixir-autogen, elixir-format
+msgid "%{count} hour ago"
+msgid_plural "%{count} hours ago"
+msgstr[0] "%{count} tund tagasi"
+msgstr[1] "%{count} tundi tagasi"
 
 #: lib/phoenix_kit_staff/activity_labels.ex:100
 #, elixir-autogen, elixir-format
@@ -1428,28 +1442,40 @@ msgid_plural "%{count} levels"
 msgstr[0] "%{count} tase"
 msgstr[1] "%{count} taset"
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:102
+#: lib/phoenix_kit_staff/web/person_events_component.ex:94
+#, elixir-autogen, elixir-format
+msgid "%{count} minute ago"
+msgid_plural "%{count} minutes ago"
+msgstr[0] "%{count} minut tagasi"
+msgstr[1] "%{count} minutit tagasi"
+
+#: lib/phoenix_kit_staff/web/person_events_component.ex:91
+#, elixir-autogen, elixir-format
+msgid "just now"
+msgstr "äsja"
+
+#: lib/phoenix_kit_staff/web/person_events_component.ex:119
 #, elixir-autogen, elixir-format
 msgid "Open in Activity log"
 msgstr "Ava tegevuste logis"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:413
+#: lib/phoenix_kit_staff/web/person_show_live.ex:424
 #, elixir-autogen, elixir-format
 msgid "Change photo"
 msgstr "Muuda fotot"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:233
+#: lib/phoenix_kit_staff/web/person_show_live.ex:230
 #, elixir-autogen, elixir-format
 msgid "Could not open the photo picker."
 msgstr "Fotovalija avamine ebaõnnestus."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:261
+#: lib/phoenix_kit_staff/web/person_show_live.ex:258
 #, elixir-autogen, elixir-format
 msgid "Could not remove the photo."
 msgstr "Foto eemaldamine ebaõnnestus."
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:94
-#: lib/phoenix_kit_staff/web/person_show_live.ex:94
+#: lib/phoenix_kit_staff/web/person_show_live.ex:91
 #, elixir-autogen, elixir-format
 msgid "Could not set the photo."
 msgstr "Foto määramine ebaõnnestus."
@@ -1459,7 +1485,7 @@ msgstr "Foto määramine ebaõnnestus."
 msgid "Profile photo removed"
 msgstr "Profiilifoto eemaldatud"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:248
+#: lib/phoenix_kit_staff/web/person_show_live.ex:245
 #, elixir-autogen, elixir-format
 msgid "Profile photo removed."
 msgstr "Profiilifoto eemaldatud."
@@ -1470,17 +1496,17 @@ msgid "Profile photo updated"
 msgstr "Profiilifoto uuendatud"
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:84
-#: lib/phoenix_kit_staff/web/person_show_live.ex:84
+#: lib/phoenix_kit_staff/web/person_show_live.ex:81
 #, elixir-autogen, elixir-format
 msgid "Profile photo updated."
 msgstr "Profiilifoto uuendatud."
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:441
+#: lib/phoenix_kit_staff/web/person_show_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "Remove photo"
 msgstr "Eemalda foto"
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:439
+#: lib/phoenix_kit_staff/web/person_show_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Remove this profile photo?"
 msgstr "Eemaldada see profiilifoto?"
@@ -1546,38 +1572,38 @@ msgstr "Kõigil töötajatel on see oskus juba olemas."
 msgid "Everyone on staff is already on this team."
 msgstr "Kõik töötajad on juba selles meeskonnas."
 
-#: lib/phoenix_kit_staff/l10n.ex:45
+#: lib/phoenix_kit_staff/l10n.ex:44
 #, elixir-autogen, elixir-format
 msgid "%{month} %{day}"
 msgstr "%{day}. %{month}"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:248
+#: lib/phoenix_kit_staff/schemas/person.ex:234
 #, elixir-autogen, elixir-format
 msgid "Contractor"
 msgstr "Lepinguline"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:246
+#: lib/phoenix_kit_staff/schemas/person.ex:232
 #, elixir-autogen, elixir-format
 msgid "Full-time"
 msgstr "Täistööajaga"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:249
+#: lib/phoenix_kit_staff/schemas/person.ex:235
 #, elixir-autogen, elixir-format
 msgid "Intern"
 msgstr "Praktikant"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:247
+#: lib/phoenix_kit_staff/schemas/person.ex:233
 #, elixir-autogen, elixir-format
 msgid "Part-time"
 msgstr "Osalise tööajaga"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:250
+#: lib/phoenix_kit_staff/schemas/person.ex:236
 #, elixir-autogen, elixir-format
 msgid "Temporary"
 msgstr "Ajutine"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:222
-#: lib/phoenix_kit_staff/schemas/person.ex:229
+#: lib/phoenix_kit_staff/schemas/person.ex:208
+#: lib/phoenix_kit_staff/schemas/person.ex:215
 #, elixir-autogen, elixir-format
 msgid "Unnamed"
 msgstr "Nimetu"
@@ -1587,7 +1613,7 @@ msgstr "Nimetu"
 msgid "already has this skill"
 msgstr "sellel oskus juba on"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:177
+#: lib/phoenix_kit_staff/schemas/person.ex:163
 #, elixir-autogen, elixir-format
 msgid "already linked to a person on staff"
 msgstr "on juba seotud ühe töötajaga"
@@ -1623,7 +1649,7 @@ msgstr "sisaldab korduvaid taseme ID-sid"
 msgid "has duplicate selector ids"
 msgstr "sisaldab korduvaid valija ID-sid"
 
-#: lib/phoenix_kit_staff/l10n.ex:146
+#: lib/phoenix_kit_staff/l10n.ex:117
 #, elixir-autogen, elixir-format
 msgid "is not a valid translations map"
 msgstr "ei ole korrektne tõlgete kogum"
@@ -1633,7 +1659,7 @@ msgstr "ei ole korrektne tõlgete kogum"
 msgid "must be a list of selectors"
 msgstr "peab olema valijate loend"
 
-#: lib/phoenix_kit_staff/schemas/person.ex:165
+#: lib/phoenix_kit_staff/schemas/person.ex:154
 #, elixir-autogen, elixir-format
 msgid "must be a valid email"
 msgstr "peab olema korrektne e-posti aadress"
@@ -1644,7 +1670,7 @@ msgid "must be on or after the start date"
 msgstr "peab olema alguskuupäeval või hiljem"
 
 #: lib/phoenix_kit_staff/schemas/employment.ex:82
-#: lib/phoenix_kit_staff/schemas/person.ex:156
+#: lib/phoenix_kit_staff/schemas/person.ex:145
 #, elixir-autogen, elixir-format
 msgid "must be one of: %{values}"
 msgstr "peab olema üks järgmistest: %{values}"

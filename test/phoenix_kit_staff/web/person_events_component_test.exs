@@ -3,6 +3,9 @@ defmodule PhoenixKitStaff.Web.PersonEventsComponentTest do
 
   use PhoenixKitStaff.LiveCase, async: false
 
+  alias PhoenixKitStaff.L10n
+  alias PhoenixKitStaff.Test.Repo
+
   setup %{conn: conn} do
     {:ok, conn: put_test_scope(conn, fake_scope())}
   end
@@ -55,4 +58,35 @@ defmodule PhoenixKitStaff.Web.PersonEventsComponentTest do
     assert html =~ "No activity recorded for this person yet."
     refute html =~ "Moved to trash"
   end
+
+  test "writes how long ago an event was, and the date past a month", %{conn: conn} do
+    person = fixture_person()
+
+    {:ok, entry} =
+      PhoenixKit.Activity.log(%{
+        action: "staff.person_updated",
+        module: "staff",
+        resource_type: "staff_person",
+        resource_uuid: person.uuid,
+        metadata: %{}
+      })
+
+    assert open_events(conn, person) =~ "just now"
+
+    backdate(entry, 2)
+    assert open_events(conn, person) =~ "2 days ago"
+
+    backdate(entry, 40)
+    html = open_events(conn, person)
+    refute html =~ "days ago"
+    assert html =~ "· #{L10n.format_date(days_ago(40))}"
+  end
+
+  defp backdate(entry, days) do
+    entry
+    |> Ecto.Changeset.change(inserted_at: days_ago(days))
+    |> Repo.update!()
+  end
+
+  defp days_ago(days), do: DateTime.add(DateTime.utc_now(), -days, :day)
 end
