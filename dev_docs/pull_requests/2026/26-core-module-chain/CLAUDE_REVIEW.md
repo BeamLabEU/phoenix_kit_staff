@@ -3,6 +3,7 @@
 **Author:** Max Don
 **Reviewer:** Claude (Opus 5.6)
 **Merge:** `c1eec73`, on core 3.15.0 (the release that carries `ModuleChain`)
+**On GitHub:** closed by its author as folded into #27 minutes before this merge was pushed. The commit is the same; #27 is reviewed in `27-core-components/`.
 **Verdict:** correct, and the right direction. Merged together with the core floor it was waiting for. Three improvements applied on top.
 
 Evidence: **run** means a test fails without the fix; **read** means source reading only.
@@ -48,6 +49,6 @@ It says a wrongly written V1 migration has a rollback that drops the tables. Tha
 #1 to #25 were reviewed earlier; this pass checked the result of them against 3.15.0.
 
 - **Fixed: `mix precommit` failed on `main`.** The lock update to `bcrypt_elixir` 4.0.0 (`139317e`) left `comeonin` behind, which nothing depends on any more, and `deps.unlock --check-unused` stopped the gate. Entry removed.
-- The full suite passes on 3.15.0 (701 tests, none excluded).
+- The full suite passes on 3.15.0 (702 tests after #27, none excluded).
 - **Not adopted: `Multilang.language_entry/3`**, public since 3.15.0 and close to `L10n.language_entry/2`. Core's returns only entries that are maps. A skill's selector and option `translations` hold plain strings (`%{"et" => "Algaja"}`), so through core's version every translated option name would read as missing. The local function stays.
 - **Not adopted: `Utils.Date.for_viewer/3`**. It formats by the site's date settings, which would change how dates on every staff page look. That is a product decision, not a compatibility fix.

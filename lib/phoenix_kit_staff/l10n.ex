@@ -8,14 +8,13 @@ defmodule PhoenixKitStaff.L10n do
   `15. Jan 2025` (or whatever the translator wrote) instead of a hardcoded
   English ordering.
 
-  The function bodies intentionally list every month as a separate
-  `gettext/1` call so the string-extraction task picks up all 12 labels
-  into the .pot file. Don't collapse them into a map-based lookup.
+  Month names are core's (`PhoenixKit.Utils.Date.short_month/1`), translated
+  in core's catalog.
   """
 
-  # Month names and date templates are core's (translated once for the whole
-  # workspace); the two strings core does not carry go through this module's
-  # own backend explicitly (`gettext_with_backend/3`, still extractable).
+  # Date templates are core's (translated once for the whole workspace); the two
+  # strings core does not carry go through this module's own backend explicitly
+  # (`gettext_with_backend/3`, still extractable).
   use Gettext, backend: PhoenixKitWeb.Gettext
 
   alias PhoenixKit.Modules.Languages.DialectMapper

@@ -649,8 +649,11 @@ defmodule PhoenixKitStaff.Web.PersonShowLive do
               </.table_default_header>
               <.table_default_body>
                 <.table_default_row :for={tm <- @memberships}>
-                  <.table_default_cell>
-                    <.link navigate={Paths.team(tm.team.uuid)} class="link link-hover font-medium">
+                  <.table_default_cell lead>
+                    <.link
+                      navigate={Paths.team(tm.team.uuid)}
+                      class="link link-hover font-medium block truncate"
+                    >
                       {Team.localized_name(tm.team, @lang)}
                     </.link>
                   </.table_default_cell>
