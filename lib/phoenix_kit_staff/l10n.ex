@@ -197,16 +197,5 @@ defmodule PhoenixKitStaff.L10n do
 
   @doc "Short 3-letter month name, translated (`Jan`, `Feb`, ...)."
   @spec short_month(1..12) :: String.t()
-  def short_month(1), do: gettext("Jan")
-  def short_month(2), do: gettext("Feb")
-  def short_month(3), do: gettext("Mar")
-  def short_month(4), do: gettext("Apr")
-  def short_month(5), do: gettext("May")
-  def short_month(6), do: gettext("Jun")
-  def short_month(7), do: gettext("Jul")
-  def short_month(8), do: gettext("Aug")
-  def short_month(9), do: gettext("Sep")
-  def short_month(10), do: gettext("Oct")
-  def short_month(11), do: gettext("Nov")
-  def short_month(12), do: gettext("Dec")
+  defdelegate short_month(month), to: PhoenixKit.Utils.Date
 end

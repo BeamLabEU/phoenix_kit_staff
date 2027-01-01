@@ -450,9 +450,7 @@ defmodule PhoenixKitStaff.Web.SkillFormLive do
               <:item :let={group}>
                 <div class="flex flex-col gap-3">
                   <div class="flex items-center gap-2">
-                    <span class="pk-drag-handle cursor-grab active:cursor-grabbing text-base-content/30 shrink-0" aria-label={gettext("Drag to reorder")}>
-                      <.icon name="hero-bars-3" class="w-4 h-4" />
-                    </span>
+                    <.drag_handle />
                     <input
                       type="text"
                       id={"selector-#{group["id"]}-name-#{@current_lang}"}
