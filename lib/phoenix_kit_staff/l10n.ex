@@ -17,7 +17,6 @@ defmodule PhoenixKitStaff.L10n do
   # (`gettext_with_backend/3`, still extractable).
   use Gettext, backend: PhoenixKitWeb.Gettext
 
-  alias PhoenixKit.Modules.Languages.DialectMapper
   alias PhoenixKit.Utils.Multilang
   require Gettext.Macros
 
@@ -70,31 +69,19 @@ defmodule PhoenixKitStaff.L10n do
   (core registers `et` but `es-ES`) and the skill seeds are stored under bare
   `et`/`ru`, so an exact lookup alone misses.
 
+  An entry is a field map (a `translations` column) or a string (a skill
+  option's translated name). Core's `PhoenixKit.Utils.Multilang.language_entry/3`
+  does the lookup.
+
   A viewer on the primary language gets no sibling: their text is the primary
   column, which another dialect's override must not replace.
   """
-  @spec language_entry(map(), String.t() | nil) :: term()
+  @spec language_entry(map(), String.t() | nil) :: map() | String.t() | nil
   def language_entry(entries, lang) when is_map(entries) and is_binary(lang) do
-    base = DialectMapper.extract_base(lang)
-
-    case entries do
-      %{^lang => entry} -> entry
-      %{^base => entry} -> entry
-      _ -> sibling_entry(entries, lang, base)
-    end
+    Multilang.language_entry(entries, lang, values: :any, siblings: lang != primary_language())
   end
 
   def language_entry(_entries, _lang), do: nil
-
-  defp sibling_entry(entries, lang, base) do
-    key =
-      entries
-      |> Map.keys()
-      |> Enum.filter(&(is_binary(&1) and DialectMapper.extract_base(&1) == base))
-      |> Enum.min(fn -> nil end)
-
-    if key && lang != primary_language(), do: Map.get(entries, key)
-  end
 
   defp primary_language do
     Multilang.primary_language()

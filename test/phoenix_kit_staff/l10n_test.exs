@@ -134,6 +134,10 @@ defmodule PhoenixKitStaff.L10nTest do
   end
 
   describe "language_entry/2" do
+    # Core's Multilang.language_entry/3 reads string entries only from the
+    # core release carrying its `values:` option.
+    @describetag :needs_unreleased_core
+
     test "an exact code wins over a base or a sibling" do
       entries = %{"es-ES" => "exact", "es" => "base", "es-MX" => "sibling"}
       assert L10n.language_entry(entries, "es-ES") == "exact"
@@ -149,6 +153,14 @@ defmodule PhoenixKitStaff.L10nTest do
 
     test "a sibling dialect is picked deterministically" do
       assert L10n.language_entry(%{"en-US" => "us", "en-GB" => "gb"}, "en-AU") == "gb"
+    end
+
+    test "a field map is an entry as well as a string" do
+      assert L10n.language_entry(%{"et" => %{"name" => "Nimi"}}, "et-EE") == %{"name" => "Nimi"}
+    end
+
+    test "a value that is neither is passed over for the next lookup" do
+      assert L10n.language_entry(%{"es-ES" => nil, "es" => "base"}, "es-ES") == "base"
     end
 
     test "a language with no entry, and a nil language, read as nothing" do

@@ -83,26 +83,9 @@ defmodule PhoenixKitStaff.Web.PersonEventsComponent do
 
   defp format_at(other), do: L10n.format_date(other) || ""
 
-  # Friendly "2 hours ago"; falls back to the absolute date past ~30 days.
+  # Friendly "2 hours ago" (core's long style); from a week back, the date.
   # The exact timestamp stays available via the row's `title` (format_at/1).
-  defp relative_time(%DateTime{} = dt) do
-    case DateTime.diff(DateTime.utc_now(), dt, :second) do
-      d when d < 45 ->
-        gettext("just now")
-
-      d when d < 3600 ->
-        ngettext("%{count} minute ago", "%{count} minutes ago", max(div(d, 60), 1))
-
-      d when d < 86_400 ->
-        ngettext("%{count} hour ago", "%{count} hours ago", div(d, 3600))
-
-      d when d < 2_592_000 ->
-        ngettext("%{count} day ago", "%{count} days ago", div(d, 86_400))
-
-      _ ->
-        L10n.format_date(dt)
-    end
-  end
+  defp relative_time(%DateTime{} = dt), do: PhoenixKit.Utils.Date.ago(dt, :long)
 
   defp relative_time(other), do: L10n.format_date(other) || ""
 
