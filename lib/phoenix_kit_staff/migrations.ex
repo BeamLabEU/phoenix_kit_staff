@@ -11,9 +11,10 @@ defmodule PhoenixKitStaff.Migrations do
   `phoenix_kit_staff_departments`, `phoenix_kit_staff_teams`, `phoenix_kit_staff_people`, `phoenix_kit_staff_team_memberships`, `phoenix_kit_staff_skills`, `phoenix_kit_staff_person_skills` and `phoenix_kit_staff_employments`. Six of them are core's V135 baseline; `phoenix_kit_staff_employments` is core's V136, the employment history that keeps the matching columns on `phoenix_kit_staff_people` as a mirror of the open span. The statements below re-state what a fresh core install builds today, with core's exact object names.
 
     * On every existing install the tables are already there: each `CREATE
-      TABLE IF NOT EXISTS`, guarded `DO $$ … pg_constraint … $$` block and
-      `CREATE INDEX IF NOT EXISTS` finds its target and does nothing. The only
-      new object is the `pkstf_schema:1` marker.
+      TABLE IF NOT EXISTS`, guarded `DO` block (core's
+      `PhoenixKit.Migrations.ModuleChain.guarded_constraint/4`) and `CREATE
+      INDEX IF NOT EXISTS` finds its target and does nothing. The only new
+      object is the `pkstf_schema:1` marker.
     * On an install whose core no longer creates the tables, the same
       statements create them, identical to what core built.
       `test/phoenix_kit_staff/integration/migrations_build_alone_test.exs` proves that against
@@ -51,10 +52,9 @@ defmodule PhoenixKitStaff.Migrations do
   alias PhoenixKit.Migrations.ModuleChain
 
   @current_version 1
-  @marker_prefix "pkstf_schema:"
   @version_table "phoenix_kit_staff_people"
   # A namespaced marker; a table without one (or with a foreign comment) reads 0.
-  @marker [marker_prefix: @marker_prefix]
+  @marker [marker_prefix: "pkstf_schema:"]
 
   @spec current_version() :: pos_integer()
   def current_version, do: @current_version
@@ -75,7 +75,9 @@ defmodule PhoenixKitStaff.Migrations do
   content to defend).
 
   Read through core's `PhoenixKit.Migrations.ModuleChain`: a catalog that
-  cannot be read raises, never answers `0`.
+  cannot be read raises `ModuleChain.UnreadableError`, never answers `0`, which
+  core's update task would take for "not installed" and answer with a migration
+  from V1.
   """
   def migrated_version_runtime(opts \\ []),
     do: ModuleChain.migrated_version_runtime(@version_table, opts, @marker)
@@ -128,7 +130,7 @@ defmodule PhoenixKitStaff.Migrations do
 
   @doc """
   The SQL `up/1` executes, as data — the testable single source. Every
-  statement is idempotent (`IF NOT EXISTS` / guarded `DO $$` block /
+  statement is idempotent (`IF NOT EXISTS` / guarded `DO` block /
   `COMMENT`), so it is safe to replay on an install where core already created
   the tables and on one with none of them.
 
@@ -151,7 +153,7 @@ defmodule PhoenixKitStaff.Migrations do
 
     List.flatten([
       v1_statements(prefix, p),
-      "COMMENT ON TABLE #{p}#{@version_table} IS '#{@marker_prefix}#{target}'"
+      version_comment(prefix, target)
     ])
   end
 
@@ -160,14 +162,17 @@ defmodule PhoenixKitStaff.Migrations do
   def down_statements(prefix \\ "public", target \\ 0)
       when is_integer(target) and target >= 0 do
     prefix = ModuleChain.prefix!(prefix: prefix)
-    p = "#{prefix}."
 
     if target > 0 do
-      ["COMMENT ON TABLE #{p}#{@version_table} IS '#{@marker_prefix}#{target}'"]
+      [version_comment(prefix, target)]
     else
-      ["COMMENT ON TABLE #{p}#{@version_table} IS NULL"]
+      ["COMMENT ON TABLE #{prefix}.#{@version_table} IS NULL"]
     end
   end
+
+  # Written by the module that reads it back, so the two formats cannot drift.
+  defp version_comment(prefix, version),
+    do: ModuleChain.version_comment(@version_table, version, [prefix: prefix] ++ @marker)
 
   # ── V1: adoption of the tables core's chain creates ─────────────────────
 
