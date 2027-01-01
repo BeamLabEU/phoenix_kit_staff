@@ -11,41 +11,41 @@
 msgid ""
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:389
+#: lib/phoenix_kit_staff/web/person_show_live.ex:388
 #, elixir-autogen, elixir-format
 msgid "%{date} · age %{age}"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:733
+#: lib/phoenix_kit_staff/web/person_form_live.ex:790
 #, elixir-autogen, elixir-format
 msgid "(editable — account not yet claimed)"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:832
-#: lib/phoenix_kit_staff/web/person_form_live.ex:833
-#: lib/phoenix_kit_staff/web/person_form_live.ex:856
+#: lib/phoenix_kit_staff/web/person_form_live.ex:889
+#: lib/phoenix_kit_staff/web/person_form_live.ex:890
+#: lib/phoenix_kit_staff/web/person_form_live.ex:915
 #, elixir-autogen, elixir-format
 msgid "+372 ..."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:163
+#: lib/phoenix_kit_staff/web/overview_live.ex:166
 #, elixir-autogen, elixir-format
 msgid "1 team"
 msgid_plural "%{count} teams"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:712
+#: lib/phoenix_kit_staff/web/person_form_live.ex:769
 #, elixir-autogen, elixir-format
 msgid "A short summary about this person"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:44
+#: lib/phoenix_kit_staff/web/person_form_live.ex:55
 #, elixir-autogen, elixir-format
 msgid "Add a new person on staff."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:188
+#: lib/phoenix_kit_staff/web/overview_live.ex:191
 #, elixir-autogen, elixir-format
 msgid "Add a team"
 msgstr ""
@@ -62,7 +62,7 @@ msgstr ""
 msgid "Adding…"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:709
+#: lib/phoenix_kit_staff/web/person_show_live.ex:710
 #, elixir-autogen, elixir-format
 msgid "Admin notes"
 msgstr ""
@@ -72,23 +72,23 @@ msgstr ""
 msgid "An account with that email already exists."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:710
+#: lib/phoenix_kit_staff/web/person_form_live.ex:767
 #, elixir-autogen, elixir-format
 msgid "Bio"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:607
+#: lib/phoenix_kit_staff/web/person_show_live.ex:596
 #, elixir-autogen, elixir-format
 msgid "Birthday"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:829
-#: lib/phoenix_kit_staff/web/person_show_live.ex:580
+#: lib/phoenix_kit_staff/web/person_form_live.ex:886
+#: lib/phoenix_kit_staff/web/person_show_live.ex:569
 #, elixir-autogen, elixir-format
 msgid "Contact"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:849
+#: lib/phoenix_kit_staff/web/person_form_live.ex:908
 #, elixir-autogen, elixir-format
 msgid "Contact's full name"
 msgstr ""
@@ -120,14 +120,14 @@ msgstr ""
 msgid "Could not remove staff."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:369
+#: lib/phoenix_kit_staff/web/person_form_live.ex:396
 #, elixir-autogen, elixir-format
 msgid "Could not rename email — %{errors}"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/department_form_live.ex:213
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1017
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:567
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1077
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:565
 #: lib/phoenix_kit_staff/web/team_form_live.ex:248
 #, elixir-autogen, elixir-format
 msgid "Create"
@@ -149,12 +149,12 @@ msgid "Create one"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/departments_live.ex:109
-#: lib/phoenix_kit_staff/web/overview_live.ex:149
+#: lib/phoenix_kit_staff/web/overview_live.ex:152
 #, elixir-autogen, elixir-format
 msgid "Create your first department"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:838
+#: lib/phoenix_kit_staff/web/person_form_live.ex:897
 #, elixir-autogen, elixir-format
 msgid "Date of birth"
 msgstr ""
@@ -169,9 +169,9 @@ msgstr ""
 msgid "Delete team %{name}? This removes all memberships."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:71
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:310
-#: lib/phoenix_kit_staff/web/person_show_live.ex:651
+#: lib/phoenix_kit_staff/web/overview_live.ex:74
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:323
+#: lib/phoenix_kit_staff/web/person_show_live.ex:646
 #: lib/phoenix_kit_staff/web/team_form_live.ex:192
 #: lib/phoenix_kit_staff/web/team_show_live.ex:168
 #: lib/phoenix_kit_staff/web/teams_live.ex:95
@@ -205,12 +205,12 @@ msgstr ""
 #: lib/phoenix_kit_staff/web/department_form_live.ex:52
 #: lib/phoenix_kit_staff/web/department_show_live.ex:44
 #: lib/phoenix_kit_staff/web/departments_live.ex:22
-#: lib/phoenix_kit_staff/web/overview_live.ex:87
+#: lib/phoenix_kit_staff/web/overview_live.ex:90
 #, elixir-autogen, elixir-format
 msgid "Departments"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:27
+#: lib/phoenix_kit_staff/web/overview_live.ex:29
 #, elixir-autogen, elixir-format
 msgid "Departments, teams, and the people in them."
 msgstr ""
@@ -220,23 +220,23 @@ msgstr ""
 msgid "Email is required."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:846
-#: lib/phoenix_kit_staff/web/person_show_live.ex:615
+#: lib/phoenix_kit_staff/web/person_form_live.ex:905
+#: lib/phoenix_kit_staff/web/person_show_live.ex:604
 #, elixir-autogen, elixir-format
 msgid "Emergency contact"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:788
+#: lib/phoenix_kit_staff/web/person_show_live.ex:789
 #, elixir-autogen, elixir-format
 msgid "Employment"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:296
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:309
 #, elixir-autogen, elixir-format
 msgid "Employment type"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:326
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:339
 #, elixir-autogen, elixir-format
 msgid "End date"
 msgstr ""
@@ -246,22 +246,22 @@ msgstr ""
 msgid "Everyone on staff, linked to their PhoenixKit user."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:757
+#: lib/phoenix_kit_staff/web/person_form_live.ex:814
 #, elixir-autogen, elixir-format
 msgid "Existing accounts suggested. Typing a new email creates an unregistered placeholder — they'll claim it on signup or OAuth login."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:802
+#: lib/phoenix_kit_staff/web/person_form_live.ex:859
 #, elixir-autogen, elixir-format
 msgid "Full name"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:238
+#: lib/phoenix_kit_staff/web/overview_live.ex:241
 #, elixir-autogen, elixir-format
 msgid "In department, not on any team"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:302
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:315
 #, elixir-autogen, elixir-format
 msgid "Job title"
 msgstr ""
@@ -277,7 +277,7 @@ msgstr ""
 #: lib/phoenix_kit_staff/web/people_live.ex:369
 #: lib/phoenix_kit_staff/web/people_live.ex:370
 #: lib/phoenix_kit_staff/web/people_live.ex:373
-#: lib/phoenix_kit_staff/web/person_form_live.ex:43
+#: lib/phoenix_kit_staff/web/person_form_live.ex:54
 #, elixir-autogen, elixir-format
 msgid "New staff"
 msgstr ""
@@ -292,7 +292,7 @@ msgid "New team"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/departments_live.ex:106
-#: lib/phoenix_kit_staff/web/overview_live.ex:145
+#: lib/phoenix_kit_staff/web/overview_live.ex:148
 #, elixir-autogen, elixir-format
 msgid "No departments yet."
 msgstr ""
@@ -307,7 +307,7 @@ msgstr ""
 msgid "No staff on this team yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:217
+#: lib/phoenix_kit_staff/web/overview_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "No staff on this team."
 msgstr ""
@@ -317,7 +317,7 @@ msgstr ""
 msgid "No teams in this department yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:187
+#: lib/phoenix_kit_staff/web/overview_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "No teams or staff yet."
 msgstr ""
@@ -327,36 +327,37 @@ msgstr ""
 msgid "No teams yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:763
+#: lib/phoenix_kit_staff/web/person_form_live.ex:464
+#: lib/phoenix_kit_staff/web/person_form_live.ex:820
 #, elixir-autogen, elixir-format
 msgid "Not a valid email."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:643
+#: lib/phoenix_kit_staff/web/person_show_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Not on any teams yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:836
-#: lib/phoenix_kit_staff/web/person_show_live.ex:605
+#: lib/phoenix_kit_staff/web/person_form_live.ex:895
+#: lib/phoenix_kit_staff/web/person_show_live.ex:594
 #, elixir-autogen, elixir-format
 msgid "Personal"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:841
-#: lib/phoenix_kit_staff/web/person_show_live.ex:585
+#: lib/phoenix_kit_staff/web/person_form_live.ex:900
+#: lib/phoenix_kit_staff/web/person_show_live.ex:574
 #, elixir-autogen, elixir-format
 msgid "Personal email"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:833
-#: lib/phoenix_kit_staff/web/person_show_live.ex:597
+#: lib/phoenix_kit_staff/web/person_form_live.ex:890
+#: lib/phoenix_kit_staff/web/person_show_live.ex:586
 #, elixir-autogen, elixir-format
 msgid "Personal phone"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:856
-#: lib/phoenix_kit_staff/web/person_show_live.ex:626
+#: lib/phoenix_kit_staff/web/person_form_live.ex:915
+#: lib/phoenix_kit_staff/web/person_show_live.ex:615
 #, elixir-autogen, elixir-format
 msgid "Phone"
 msgstr ""
@@ -377,8 +378,8 @@ msgstr ""
 msgid "Record not found."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:852
-#: lib/phoenix_kit_staff/web/person_show_live.ex:622
+#: lib/phoenix_kit_staff/web/person_form_live.ex:911
+#: lib/phoenix_kit_staff/web/person_show_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Relationship"
 msgstr ""
@@ -405,9 +406,9 @@ msgstr ""
 msgid "Select staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:35
-#: lib/phoenix_kit_staff/web/person_form_live.ex:858
-#: lib/phoenix_kit_staff/web/person_show_live.ex:670
+#: lib/phoenix_kit_staff.ex:37
+#: lib/phoenix_kit_staff/web/person_form_live.ex:918
+#: lib/phoenix_kit_staff/web/person_show_live.ex:671
 #: lib/phoenix_kit_staff/web/skill_form_live.ex:57
 #: lib/phoenix_kit_staff/web/skill_form_live.ex:81
 #: lib/phoenix_kit_staff/web/skill_show_live.ex:52
@@ -427,30 +428,30 @@ msgstr ""
 msgid "Staff added."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:467
+#: lib/phoenix_kit_staff/web/person_form_live.ex:524
 #, elixir-autogen, elixir-format
 msgid "Staff created for %{email}, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:477
+#: lib/phoenix_kit_staff/web/person_form_live.ex:534
 #, elixir-autogen, elixir-format
 msgid "Staff created, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:473
+#: lib/phoenix_kit_staff/web/person_form_live.ex:530
 #, elixir-autogen, elixir-format
 msgid "Staff created."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:459
+#: lib/phoenix_kit_staff/web/person_form_live.ex:516
 #, elixir-autogen, elixir-format
 msgid "Staff created. %{email} can claim their account by signing up or logging in via OAuth."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:187
-#: lib/phoenix_kit_staff/web/person_form_live.ex:65
-#: lib/phoenix_kit_staff/web/person_form_live.ex:382
-#: lib/phoenix_kit_staff/web/person_show_live.ex:31
+#: lib/phoenix_kit_staff/web/person_form_live.ex:76
+#: lib/phoenix_kit_staff/web/person_form_live.ex:409
+#: lib/phoenix_kit_staff/web/person_show_live.ex:33
 #, elixir-autogen, elixir-format
 msgid "Staff not found."
 msgstr ""
@@ -461,25 +462,25 @@ msgstr ""
 msgid "Staff removed."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:486
+#: lib/phoenix_kit_staff/web/person_form_live.ex:543
 #, elixir-autogen, elixir-format
 msgid "Staff updated, but could not be added to the selected team. Please add them from the team page."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:482
+#: lib/phoenix_kit_staff/web/person_form_live.ex:539
 #, elixir-autogen, elixir-format
 msgid "Staff updated."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:323
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:336
 #, elixir-autogen, elixir-format
 msgid "Start date"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:74
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:316
-#: lib/phoenix_kit_staff/web/person_form_live.ex:822
-#: lib/phoenix_kit_staff/web/person_show_live.ex:650
+#: lib/phoenix_kit_staff/web/overview_live.ex:77
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:329
+#: lib/phoenix_kit_staff/web/person_form_live.ex:879
+#: lib/phoenix_kit_staff/web/person_show_live.ex:644
 #, elixir-autogen, elixir-format
 msgid "Team"
 msgstr ""
@@ -508,8 +509,8 @@ msgstr ""
 
 #: lib/phoenix_kit_staff/web/department_show_live.ex:88
 #: lib/phoenix_kit_staff/web/departments_live.ex:97
-#: lib/phoenix_kit_staff/web/overview_live.ex:95
-#: lib/phoenix_kit_staff/web/person_show_live.ex:639
+#: lib/phoenix_kit_staff/web/overview_live.ex:98
+#: lib/phoenix_kit_staff/web/person_show_live.ex:628
 #: lib/phoenix_kit_staff/web/team_form_live.ex:41
 #: lib/phoenix_kit_staff/web/team_form_live.ex:64
 #: lib/phoenix_kit_staff/web/team_show_live.ex:45
@@ -523,7 +524,7 @@ msgstr ""
 msgid "Teams across all departments."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:264
+#: lib/phoenix_kit_staff/web/overview_live.ex:267
 #, elixir-autogen, elixir-format
 msgid "These staff have no primary department and aren't on any team."
 msgstr ""
@@ -533,7 +534,7 @@ msgstr ""
 msgid "This department was deleted."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:151
+#: lib/phoenix_kit_staff/web/person_show_live.ex:154
 #, elixir-autogen, elixir-format
 msgid "This staff member was deleted."
 msgstr ""
@@ -543,7 +544,7 @@ msgstr ""
 msgid "This team was deleted."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:767
+#: lib/phoenix_kit_staff/web/person_form_live.ex:824
 #, elixir-autogen, elixir-format
 msgid "This user already has a staff profile."
 msgstr ""
@@ -558,17 +559,17 @@ msgstr ""
 msgid "Top-level organizational units."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:742
+#: lib/phoenix_kit_staff/web/person_form_live.ex:799
 #, elixir-autogen, elixir-format
 msgid "Type or pick an email"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:261
+#: lib/phoenix_kit_staff/web/overview_live.ex:264
 #, elixir-autogen, elixir-format
 msgid "Unassigned staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:115
+#: lib/phoenix_kit_staff/web/overview_live.ex:118
 #, elixir-autogen, elixir-format
 msgid "Upcoming birthdays"
 msgstr ""
@@ -578,7 +579,7 @@ msgstr ""
 msgid "Update department details."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:88
+#: lib/phoenix_kit_staff/web/person_form_live.ex:99
 #, elixir-autogen, elixir-format
 msgid "Update staff profile."
 msgstr ""
@@ -588,33 +589,33 @@ msgstr ""
 msgid "Update team details."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:777
+#: lib/phoenix_kit_staff/web/person_form_live.ex:834
 #, elixir-autogen, elixir-format
 msgid "Will create a placeholder account — person claims it on signup."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:772
+#: lib/phoenix_kit_staff/web/person_form_live.ex:829
 #, elixir-autogen, elixir-format
 msgid "Will link to existing account."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:582
+#: lib/phoenix_kit_staff/web/person_show_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Work email"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:334
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:347
 #, elixir-autogen, elixir-format
 msgid "Work location"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:832
-#: lib/phoenix_kit_staff/web/person_show_live.ex:593
+#: lib/phoenix_kit_staff/web/person_form_live.ex:889
+#: lib/phoenix_kit_staff/web/person_show_live.ex:582
 #, elixir-autogen, elixir-format
 msgid "Work phone"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:759
+#: lib/phoenix_kit_staff/web/person_form_live.ex:816
 #, elixir-autogen, elixir-format
 msgid "You can rename a placeholder account while nobody has claimed it yet."
 msgstr ""
@@ -624,32 +625,32 @@ msgstr ""
 msgid "You need at least one department first."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:803
+#: lib/phoenix_kit_staff/web/person_form_live.ex:860
 #, elixir-autogen, elixir-format
 msgid "e.g. Jane Smith"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:303
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:316
 #, elixir-autogen, elixir-format
 msgid "e.g. Senior Engineer"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:853
+#: lib/phoenix_kit_staff/web/person_form_live.ex:912
 #, elixir-autogen, elixir-format
 msgid "e.g. spouse, parent"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:131
+#: lib/phoenix_kit_staff/web/overview_live.ex:134
 #, elixir-autogen, elixir-format
 msgid "in %{days}d (%{date})"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:787
+#: lib/phoenix_kit_staff/web/person_form_live.ex:844
 #, elixir-autogen, elixir-format
 msgid "locked"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:843
+#: lib/phoenix_kit_staff/web/person_form_live.ex:902
 #, elixir-autogen, elixir-format
 msgid "non-work email"
 msgstr ""
@@ -659,74 +660,74 @@ msgstr ""
 msgid "search by name or email"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:129
+#: lib/phoenix_kit_staff/web/overview_live.ex:132
 #, elixir-autogen, elixir-format
 msgid "tomorrow"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:385
+#: lib/phoenix_kit_staff/web/person_show_live.ex:384
 #, elixir-autogen, elixir-format
 msgid "🎂 in 1 day"
 msgid_plural "🎂 in %{count} days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/phoenix_kit_staff/web/overview_live.ex:127
-#: lib/phoenix_kit_staff/web/person_show_live.ex:384
+#: lib/phoenix_kit_staff/web/overview_live.ex:130
+#: lib/phoenix_kit_staff/web/person_show_live.ex:383
 #, elixir-autogen, elixir-format
 msgid "🎂 today!"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:30
+#: lib/phoenix_kit_staff.ex:32
 #, elixir-autogen, elixir-format
 msgid "Edit Department"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:34
+#: lib/phoenix_kit_staff.ex:36
 #, elixir-autogen, elixir-format
 msgid "Edit Staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:32
+#: lib/phoenix_kit_staff.ex:34
 #, elixir-autogen, elixir-format
 msgid "Edit Team"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:29
+#: lib/phoenix_kit_staff.ex:31
 #, elixir-autogen, elixir-format
 msgid "New Department"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:33
+#: lib/phoenix_kit_staff.ex:35
 #, elixir-autogen, elixir-format
 msgid "New Staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:31
+#: lib/phoenix_kit_staff.ex:33
 #, elixir-autogen, elixir-format
 msgid "New Team"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:28
-#: lib/phoenix_kit_staff/web/overview_live.ex:26
-#: lib/phoenix_kit_staff/web/person_show_live.ex:787
+#: lib/phoenix_kit_staff.ex:30
+#: lib/phoenix_kit_staff/web/overview_live.ex:28
+#: lib/phoenix_kit_staff/web/person_show_live.ex:788
 #, elixir-autogen, elixir-format
 msgid "Overview"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:27
-#: lib/phoenix_kit_staff/web/helpers.ex:49
+#: lib/phoenix_kit_staff.ex:29
+#: lib/phoenix_kit_staff/web/helpers.ex:131
 #: lib/phoenix_kit_staff/web/people_live.ex:37
 #, elixir-autogen, elixir-format
 msgid "Staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:293
+#: lib/phoenix_kit_staff/web/person_form_live.ex:323
 #, elixir-autogen, elixir-format
 msgid "A trashed staff profile already exists for this email — restore it instead of creating a new one."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:796
+#: lib/phoenix_kit_staff/web/person_show_live.ex:797
 #, elixir-autogen, elixir-format
 msgid "Comments"
 msgstr ""
@@ -737,17 +738,17 @@ msgid "Could not delete skill."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:256
-#: lib/phoenix_kit_staff/web/person_show_live.ex:342
+#: lib/phoenix_kit_staff/web/person_show_live.ex:341
 #, elixir-autogen, elixir-format
 msgid "Could not delete staff."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:279
+#: lib/phoenix_kit_staff/web/person_show_live.ex:282
 #, elixir-autogen, elixir-format
 msgid "Could not move staff to trash."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:300
+#: lib/phoenix_kit_staff/web/person_show_live.ex:303
 #, elixir-autogen, elixir-format
 msgid "Could not restore staff."
 msgstr ""
@@ -766,7 +767,7 @@ msgstr ""
 #: lib/phoenix_kit_staff/web/people_live.ex:432
 #: lib/phoenix_kit_staff/web/people_live.ex:471
 #: lib/phoenix_kit_staff/web/people_live.ex:472
-#: lib/phoenix_kit_staff/web/person_show_live.ex:483
+#: lib/phoenix_kit_staff/web/person_show_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Delete permanently"
 msgstr ""
@@ -777,12 +778,12 @@ msgid "Delete skill %{name}? It will be removed from %{count} people."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:429
-#: lib/phoenix_kit_staff/web/person_show_live.ex:480
+#: lib/phoenix_kit_staff/web/person_show_live.ex:469
 #, elixir-autogen, elixir-format
 msgid "Deleting…"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:37
+#: lib/phoenix_kit_staff.ex:39
 #, elixir-autogen, elixir-format
 msgid "Edit Skill"
 msgstr ""
@@ -793,14 +794,14 @@ msgid "Level"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:452
-#: lib/phoenix_kit_staff/web/person_show_live.ex:496
+#: lib/phoenix_kit_staff/web/person_show_live.ex:485
 #, elixir-autogen, elixir-format
 msgid "Move this staff to the trash? The user account stays; restore anytime from the Trash filter."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:357
 #: lib/phoenix_kit_staff/web/people_live.ex:454
-#: lib/phoenix_kit_staff/web/person_show_live.ex:498
+#: lib/phoenix_kit_staff/web/person_show_live.ex:487
 #, elixir-autogen, elixir-format
 msgid "Move to trash"
 msgstr ""
@@ -813,12 +814,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:451
-#: lib/phoenix_kit_staff/web/person_show_live.ex:495
+#: lib/phoenix_kit_staff/web/person_show_live.ex:484
 #, elixir-autogen, elixir-format
 msgid "Moving…"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:36
+#: lib/phoenix_kit_staff.ex:38
 #, elixir-autogen, elixir-format
 msgid "New Skill"
 msgstr ""
@@ -836,7 +837,7 @@ msgstr ""
 msgid "No one has this skill yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:680
+#: lib/phoenix_kit_staff/web/person_show_live.ex:681
 #, elixir-autogen, elixir-format
 msgid "No skills assigned yet."
 msgstr ""
@@ -859,7 +860,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:430
-#: lib/phoenix_kit_staff/web/person_show_live.ex:481
+#: lib/phoenix_kit_staff/web/person_show_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Permanently delete this staff? This cannot be undone and will clear their project-assignment links."
 msgstr ""
@@ -878,13 +879,13 @@ msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:338
 #: lib/phoenix_kit_staff/web/people_live.ex:422
-#: lib/phoenix_kit_staff/web/person_show_live.ex:472
+#: lib/phoenix_kit_staff/web/person_show_live.ex:461
 #, elixir-autogen, elixir-format
 msgid "Restore"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:74
-#: lib/phoenix_kit_staff/web/person_form_live.ex:388
+#: lib/phoenix_kit_staff/web/person_form_live.ex:85
+#: lib/phoenix_kit_staff/web/person_form_live.ex:415
 #, elixir-autogen, elixir-format
 msgid "Restore this staff before editing."
 msgstr ""
@@ -897,7 +898,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:420
-#: lib/phoenix_kit_staff/web/person_show_live.ex:470
+#: lib/phoenix_kit_staff/web/person_show_live.ex:459
 #, elixir-autogen, elixir-format
 msgid "Restoring…"
 msgstr ""
@@ -907,7 +908,7 @@ msgstr ""
 msgid "Select all staff"
 msgstr ""
 
-#: lib/phoenix_kit_staff.ex:38
+#: lib/phoenix_kit_staff.ex:40
 #, elixir-autogen, elixir-format
 msgid "Skill"
 msgstr ""
@@ -945,19 +946,19 @@ msgid "Some staff are still referenced elsewhere and couldn't be deleted."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:203
-#: lib/phoenix_kit_staff/web/person_show_live.ex:276
+#: lib/phoenix_kit_staff/web/person_show_live.ex:279
 #, elixir-autogen, elixir-format
 msgid "Staff moved to trash."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:239
-#: lib/phoenix_kit_staff/web/person_show_live.ex:323
+#: lib/phoenix_kit_staff/web/person_show_live.ex:322
 #, elixir-autogen, elixir-format
 msgid "Staff permanently deleted."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:221
-#: lib/phoenix_kit_staff/web/person_show_live.ex:297
+#: lib/phoenix_kit_staff/web/person_show_live.ex:300
 #, elixir-autogen, elixir-format
 msgid "Staff restored."
 msgstr ""
@@ -977,13 +978,13 @@ msgstr ""
 msgid "This staff is already in the trash."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:525
+#: lib/phoenix_kit_staff/web/person_show_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "This staff is in the trash. Restore to bring them back to the active roster."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/people_live.ex:245
-#: lib/phoenix_kit_staff/web/person_show_live.ex:331
+#: lib/phoenix_kit_staff/web/person_show_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "This staff is still referenced elsewhere and couldn't be deleted."
 msgstr ""
@@ -1018,57 +1019,57 @@ msgstr ""
 msgid "selected"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:683
+#: lib/phoenix_kit_staff/web/person_show_live.ex:684
 #, elixir-autogen, elixir-format
 msgid "Add skills"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:675
+#: lib/phoenix_kit_staff/web/person_show_live.ex:676
 #, elixir-autogen, elixir-format
 msgid "Manage"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:979
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1039
 #, elixir-autogen, elixir-format
 msgid "Type to search skills…"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:879
-#: lib/phoenix_kit_staff/web/person_form_live.ex:963
+#: lib/phoenix_kit_staff/web/person_form_live.ex:939
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1023
 #, elixir-autogen, elixir-format
 msgid "Add a skill"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:889
-#: lib/phoenix_kit_staff/web/person_form_live.ex:957
-#: lib/phoenix_kit_staff/web/person_form_live.ex:970
-#: lib/phoenix_kit_staff/web/person_form_live.ex:1003
+#: lib/phoenix_kit_staff/web/person_form_live.ex:949
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1017
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1030
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1063
 #, elixir-autogen, elixir-format
 msgid "Add / edit skills"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:996
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1056
 #, elixir-autogen, elixir-format
 msgid "No matching skills."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:882
+#: lib/phoenix_kit_staff/web/person_form_live.ex:942
 #, elixir-autogen, elixir-format
 msgid "No skills have been created yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:538
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:536
 #, elixir-autogen, elixir-format
 msgid "Add level"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:555
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "Add standard levels"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:513
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:514
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:511
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:512
 #, elixir-autogen, elixir-format
 msgid "Level name"
 msgstr ""
@@ -1078,18 +1079,17 @@ msgstr ""
 msgid "optional"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:950
+#: lib/phoenix_kit_staff/web/person_form_live.ex:1010
 #, elixir-autogen, elixir-format
 msgid "All available skills are added."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:547
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:545
 #, elixir-autogen, elixir-format
 msgid "Add selector"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:453
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:503
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:501
 #, elixir-autogen, elixir-format
 msgid "Drag to reorder"
 msgstr ""
@@ -1099,7 +1099,7 @@ msgstr ""
 msgid "Level selectors"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:476
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Multiple"
 msgstr ""
@@ -1109,93 +1109,93 @@ msgstr ""
 msgid "No selectors — this skill is assigned with no level. Add a selector (e.g. Proficiency, Difficulty), or leave empty."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "On: multiple options can be selected at once. Off: a single option."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:464
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "Selector name"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:463
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:461
 #, elixir-autogen, elixir-format
 msgid "Selector name (e.g. Proficiency)"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/skill_form_live.ex:476
+#: lib/phoenix_kit_staff/web/skill_form_live.ex:474
 #, elixir-autogen, elixir-format
 msgid "Single"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:259
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:272
 #, elixir-autogen, elixir-format
 msgid "(untitled role)"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:275
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:371
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:288
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:384
 #, elixir-autogen, elixir-format
 msgid "Add employment"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:392
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:405
 #, elixir-autogen, elixir-format
 msgid "Current"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:275
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:288
 #, elixir-autogen, elixir-format
 msgid "Edit employment"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:362
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:375
 #, elixir-autogen, elixir-format
 msgid "Employment history"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:425
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:438
 #, elixir-autogen, elixir-format
 msgid "End now"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:426
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:439
 #, elixir-autogen, elixir-format
 msgid "End this role today"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:339
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:352
 #, elixir-autogen, elixir-format
 msgid "Notes"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_form_live.ex:817
+#: lib/phoenix_kit_staff/web/person_form_live.ex:874
 #, elixir-autogen, elixir-format
 msgid "Organization"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:436
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:449
 #, elixir-autogen, elixir-format
 msgid "Remove this employment record?"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:254
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:267
 #, elixir-autogen, elixir-format
 msgid "no dates"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:252
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:265
 #, elixir-autogen, elixir-format
 msgid "present"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:378
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:391
 #, elixir-autogen, elixir-format
 msgid "No employment recorded yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_employment_component.ex:279
+#: lib/phoenix_kit_staff/web/person_employment_component.ex:292
 #, elixir-autogen, elixir-format
 msgid "Carried over from %{role}, starting today — adjust the dates and change whatever differs."
 msgstr ""
@@ -1250,8 +1250,8 @@ msgstr ""
 msgid "Employment updated"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:116
-#: lib/phoenix_kit_staff/web/person_show_live.ex:794
+#: lib/phoenix_kit_staff/web/person_events_component.ex:99
+#: lib/phoenix_kit_staff/web/person_show_live.ex:795
 #, elixir-autogen, elixir-format
 msgid "Events"
 msgstr ""
@@ -1262,7 +1262,7 @@ msgid "File removed"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:267
-#: lib/phoenix_kit_staff/web/person_show_live.ex:791
+#: lib/phoenix_kit_staff/web/person_show_live.ex:792
 #, elixir-autogen, elixir-format
 msgid "Files"
 msgstr ""
@@ -1273,7 +1273,7 @@ msgid "Image removed"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:267
-#: lib/phoenix_kit_staff/web/person_show_live.ex:792
+#: lib/phoenix_kit_staff/web/person_show_live.ex:793
 #, elixir-autogen, elixir-format
 msgid "Images"
 msgstr ""
@@ -1283,7 +1283,7 @@ msgstr ""
 msgid "Moved to trash"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:127
+#: lib/phoenix_kit_staff/web/person_events_component.ex:110
 #, elixir-autogen, elixir-format
 msgid "No activity recorded for this person yet."
 msgstr ""
@@ -1298,7 +1298,7 @@ msgstr ""
 msgid "No images yet."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:162
+#: lib/phoenix_kit_staff/web/person_events_component.ex:145
 #, elixir-autogen, elixir-format
 msgid "Page %{page} of %{total}"
 msgstr ""
@@ -1386,24 +1386,10 @@ msgid_plural "Only images can be added here — skipped %{count} non-image files
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:100
-#, elixir-autogen, elixir-format
-msgid "%{count} day ago"
-msgid_plural "%{count} days ago"
-msgstr[0] ""
-msgstr[1] ""
-
 #: lib/phoenix_kit_staff/activity_labels.ex:97
 #, elixir-autogen, elixir-format
 msgid "%{count} file"
 msgid_plural "%{count} files"
-msgstr[0] ""
-msgstr[1] ""
-
-#: lib/phoenix_kit_staff/web/person_events_component.ex:97
-#, elixir-autogen, elixir-format
-msgid "%{count} hour ago"
-msgid_plural "%{count} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -1421,40 +1407,28 @@ msgid_plural "%{count} levels"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/phoenix_kit_staff/web/person_events_component.ex:94
-#, elixir-autogen, elixir-format
-msgid "%{count} minute ago"
-msgid_plural "%{count} minutes ago"
-msgstr[0] ""
-msgstr[1] ""
-
-#: lib/phoenix_kit_staff/web/person_events_component.ex:91
-#, elixir-autogen, elixir-format
-msgid "just now"
-msgstr ""
-
-#: lib/phoenix_kit_staff/web/person_events_component.ex:119
+#: lib/phoenix_kit_staff/web/person_events_component.ex:102
 #, elixir-autogen, elixir-format
 msgid "Open in Activity log"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:424
+#: lib/phoenix_kit_staff/web/person_show_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Change photo"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:230
+#: lib/phoenix_kit_staff/web/person_show_live.ex:233
 #, elixir-autogen, elixir-format
 msgid "Could not open the photo picker."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:258
+#: lib/phoenix_kit_staff/web/person_show_live.ex:261
 #, elixir-autogen, elixir-format
 msgid "Could not remove the photo."
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:94
-#: lib/phoenix_kit_staff/web/person_show_live.ex:91
+#: lib/phoenix_kit_staff/web/person_show_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "Could not set the photo."
 msgstr ""
@@ -1464,7 +1438,7 @@ msgstr ""
 msgid "Profile photo removed"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:245
+#: lib/phoenix_kit_staff/web/person_show_live.ex:248
 #, elixir-autogen, elixir-format
 msgid "Profile photo removed."
 msgstr ""
@@ -1475,17 +1449,17 @@ msgid "Profile photo updated"
 msgstr ""
 
 #: lib/phoenix_kit_staff/web/person_media_component.ex:84
-#: lib/phoenix_kit_staff/web/person_show_live.ex:81
+#: lib/phoenix_kit_staff/web/person_show_live.ex:84
 #, elixir-autogen, elixir-format
 msgid "Profile photo updated."
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:452
+#: lib/phoenix_kit_staff/web/person_show_live.ex:441
 #, elixir-autogen, elixir-format
 msgid "Remove photo"
 msgstr ""
 
-#: lib/phoenix_kit_staff/web/person_show_live.ex:450
+#: lib/phoenix_kit_staff/web/person_show_live.ex:439
 #, elixir-autogen, elixir-format
 msgid "Remove this profile photo?"
 msgstr ""
@@ -1551,38 +1525,38 @@ msgstr ""
 msgid "Everyone on staff is already on this team."
 msgstr ""
 
-#: lib/phoenix_kit_staff/l10n.ex:44
+#: lib/phoenix_kit_staff/l10n.ex:45
 #, elixir-autogen, elixir-format
 msgid "%{month} %{day}"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:234
+#: lib/phoenix_kit_staff/schemas/person.ex:248
 #, elixir-autogen, elixir-format
 msgid "Contractor"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:232
+#: lib/phoenix_kit_staff/schemas/person.ex:246
 #, elixir-autogen, elixir-format
 msgid "Full-time"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:235
+#: lib/phoenix_kit_staff/schemas/person.ex:249
 #, elixir-autogen, elixir-format
 msgid "Intern"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:233
+#: lib/phoenix_kit_staff/schemas/person.ex:247
 #, elixir-autogen, elixir-format
 msgid "Part-time"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:236
+#: lib/phoenix_kit_staff/schemas/person.ex:250
 #, elixir-autogen, elixir-format
 msgid "Temporary"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:208
-#: lib/phoenix_kit_staff/schemas/person.ex:215
+#: lib/phoenix_kit_staff/schemas/person.ex:222
+#: lib/phoenix_kit_staff/schemas/person.ex:229
 #, elixir-autogen, elixir-format
 msgid "Unnamed"
 msgstr ""
@@ -1592,7 +1566,7 @@ msgstr ""
 msgid "already has this skill"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:163
+#: lib/phoenix_kit_staff/schemas/person.ex:177
 #, elixir-autogen, elixir-format
 msgid "already linked to a person on staff"
 msgstr ""
@@ -1628,7 +1602,7 @@ msgstr ""
 msgid "has duplicate selector ids"
 msgstr ""
 
-#: lib/phoenix_kit_staff/l10n.ex:117
+#: lib/phoenix_kit_staff/l10n.ex:146
 #, elixir-autogen, elixir-format
 msgid "is not a valid translations map"
 msgstr ""
@@ -1638,7 +1612,7 @@ msgstr ""
 msgid "must be a list of selectors"
 msgstr ""
 
-#: lib/phoenix_kit_staff/schemas/person.ex:154
+#: lib/phoenix_kit_staff/schemas/person.ex:165
 #, elixir-autogen, elixir-format
 msgid "must be a valid email"
 msgstr ""
@@ -1649,7 +1623,7 @@ msgid "must be on or after the start date"
 msgstr ""
 
 #: lib/phoenix_kit_staff/schemas/employment.ex:82
-#: lib/phoenix_kit_staff/schemas/person.ex:145
+#: lib/phoenix_kit_staff/schemas/person.ex:156
 #, elixir-autogen, elixir-format
 msgid "must be one of: %{values}"
 msgstr ""
