@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 0.13.0 - 2027-01-01
+
+Needs PhoenixKit 3.15.0 or later. No migration (the chain stays at V1).
+
+### Changed
+
+- **Core pin raised to `>= 3.15.0 and < 4.0.0`** (was `>= 3.11.0`). A host on an older core upgrades core first (`mix deps.update phoenix_kit`, then `mix phoenix_kit.update`); core 3.15 needs Leaf 0.18.3 or later, so a host locked on an older Leaf updates it in the same step.
+- The migration chain reads and writes its version marker, checks the schema prefix and guards constraints through core's `PhoenixKit.Migrations.ModuleChain` instead of its own copies. The marker format is the same, so an installed site reads the same version. Prefixes follow core's rules: lower case, with a length cap.
+- The teams table on a person's page is core's fitting table: a long team name truncates, and on a narrow screen the Department column is dropped rather than scrolled. The skill form's selector drag handle and the short month names are core's too.
+- Dependencies updated in the lock: PhoenixKit 3.15.0, phoenix_kit_comments 0.11.0, Leaf 0.18.3, bcrypt_elixir 4.0, mint 1.12.2 (security advisory) and others. The `phoenix_kit_comments` requirement stays `~> 0.5`.
+
+### Fixed
+
+- **A failed version read no longer counts as "not installed".** `PhoenixKitStaff.Migrations.migrated_version_runtime/1` answered 0 on a query error or a dead pool, which `mix phoenix_kit.update` could answer with a needless migration from V1. It now raises `ModuleChain.UnreadableError`, which core reports as unreadable.
+
 ## 0.12.0 - 2026-12-06
 
 Needs PhoenixKit 3.11.0 or later. No migration (the chain stays at V1).
