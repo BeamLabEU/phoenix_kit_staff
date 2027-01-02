@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## 0.13.0 - 2027-01-01
+## 0.13.0 - 2027-01-02
 
 Needs PhoenixKit 3.15.0 or later. No migration (the chain stays at V1).
 
@@ -14,6 +14,7 @@ Needs PhoenixKit 3.15.0 or later. No migration (the chain stays at V1).
 - The migration chain reads and writes its version marker, checks the schema prefix and guards constraints through core's `PhoenixKit.Migrations.ModuleChain` instead of its own copies. The marker format is the same, so an installed site reads the same version. Prefixes follow core's rules: lower case, with a length cap.
 - The teams table on a person's page is core's fitting table: a long team name truncates, and on a narrow screen the Department column is dropped rather than scrolled. The skill form's selector drag handle and the short month names are core's too.
 - Dependencies updated in the lock: PhoenixKit 3.15.0, phoenix_kit_comments 0.11.0, Leaf 0.18.3, bcrypt_elixir 4.0, mint 1.12.2 (security advisory) and others. The `phoenix_kit_comments` requirement stays `~> 0.5`.
+- A translated text or skill name is looked up through core's `Multilang.language_entry/3` instead of the module's own copy (#28). The same text is shown as before.
 
 ### Fixed
 
